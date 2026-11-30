@@ -1,110 +1,110 @@
 {
-  "generated_at": "2026-11-29T22:30:52.161545+00:00",
+  "generated_at": "2026-11-30T03:58:45.183291+00:00",
   "niche": "Rust",
   "stories": [
     {
-      "id": "rss-c341a326",
+      "id": "rss-4eef0fb7",
+      "title": "I'm building roadmaps to learn new topics in Rust",
+      "url": "https://users.rust-lang.org/t/im-building-roadmaps-to-learn-new-topics-in-rust/144043",
+      "domain": "users.rust-lang.org",
+      "score": 129.1,
+      "hn_points": null,
+      "source": "rss",
+      "age_hours": 5.2,
+      "published_at": "2026-11-29T22:46:58+00:00",
+      "tldr": "",
+      "heat": 1.0
+    },
+    {
+      "id": "rss-9d49d173",
       "title": "Introducing Halcyon, a GPU-accelerated UI framework for Rust",
       "url": "https://users.rust-lang.org/t/introducing-halcyon-a-gpu-accelerated-ui-framework-for-rust/144022",
       "domain": "users.rust-lang.org",
-      "score": 58.11,
+      "score": 49.63,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 32.83,
+      "age_hours": 38.3,
       "published_at": "2026-11-28T13:40:47+00:00",
       "tldr": "",
-      "heat": 1.0
+      "heat": 0.3844
     },
     {
       "id": "hn-50684981",
       "title": "Ask HN: Why bother with new programming languages?",
       "url": "https://news.ycombinator.com/item?id=50684981",
       "domain": "news.ycombinator.com",
-      "score": 50.55,
-      "hn_points": 11,
+      "score": 48.8,
+      "hn_points": 12,
       "tldr": "",
       "source": "hn",
-      "age_hours": 18.13,
+      "age_hours": 23.59,
       "published_at": "2026-11-29T04:23:06+00:00",
-      "heat": 0.8699
+      "heat": 0.378
     },
     {
-      "id": "rss-362d1bb5",
+      "id": "rss-d581995b",
       "title": "[Show & Tell] MacroMag OS – A Zero-GNU Linux distribution powered by a Rust PID 1 object-oriented shell (VOS) & custom package manager (MUR) for x86_64 & ARM64",
       "url": "https://users.rust-lang.org/t/show-tell-macromag-os-a-zero-gnu-linux-distribution-powered-by-a-rust-pid-1-object-oriented-shell-vos-custom-package-manager-mur-for-x86-64-arm64/144011",
       "domain": "users.rust-lang.org",
-      "score": 33.98,
+      "score": 29.02,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 51.41,
+      "age_hours": 56.88,
       "published_at": "2026-11-27T19:06:05+00:00",
       "tldr": "",
-      "heat": 0.5848
+      "heat": 0.2248
     },
     {
-      "id": "rss-64e1312c",
+      "id": "rss-ce9af7f9",
       "title": "The last day of the sale v1.0.0",
       "url": "https://users.rust-lang.org/t/the-last-day-of-the-sale-v1-0-0/144009",
       "domain": "users.rust-lang.org",
-      "score": 31.32,
+      "score": 26.74,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 54.24,
+      "age_hours": 59.71,
       "published_at": "2026-11-27T16:16:23+00:00",
       "tldr": "",
-      "heat": 0.539
+      "heat": 0.2071
     },
     {
-      "id": "rss-ff6ae6a2",
+      "id": "rss-e28cf88e",
       "title": "[ANN] Curvine: a distributed POSIX file system and cache over object storage, written in Rust",
       "url": "https://users.rust-lang.org/t/ann-curvine-a-distributed-posix-file-system-and-cache-over-object-storage-written-in-rust/143995",
       "domain": "users.rust-lang.org",
-      "score": 26.67,
+      "score": 22.78,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 59.79,
+      "age_hours": 65.26,
       "published_at": "2026-11-27T10:43:11+00:00",
       "tldr": "",
-      "heat": 0.459
+      "heat": 0.1765
     },
     {
-      "id": "rss-66d21a0c",
-      "title": "Announcing Rust 1.100.1",
-      "url": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
-      "domain": "blog.rust-lang.org",
-      "score": 26.1,
-      "hn_points": null,
-      "source": "rss",
-      "age_hours": 70.51,
-      "published_at": "2026-11-27T00:00:00+00:00",
-      "tldr": "",
-      "heat": 0.4491
-    },
-    {
-      "id": "rss-855612b2",
+      "id": "rss-ffb4a2de",
       "title": "[ANN] FashionCraft 0.2.1 – 3D garment design app (egui + wgpu, GPU cloth simulation)",
       "url": "https://users.rust-lang.org/t/ann-fashioncraft-0-2-1-3d-garment-design-app-egui-wgpu-gpu-cloth-simulation/143992",
       "domain": "users.rust-lang.org",
-      "score": 24.51,
+      "score": 20.93,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 62.72,
+      "age_hours": 68.19,
       "published_at": "2026-11-27T07:47:22+00:00",
       "tldr": "",
-      "heat": 0.4218
+      "heat": 0.1621
     },
     {
-      "id": "rss-430d3277",
+      "id": "rss-f7a3645d",
       "title": "Ordet – an offline terminal word processor in Rust",
       "url": "https://users.rust-lang.org/t/ordet-an-offline-terminal-word-processor-in-rust/143986",
       "domain": "users.rust-lang.org",
-      "score": 24.36,
+      "score": 20.8,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 62.94,
+      "age_hours": 68.41,
       "published_at": "2026-11-27T07:34:11+00:00",
       "tldr": "",
-      "heat": 0.4192
+      "heat": 0.1611
     }
   ]
 }
