@@ -1,71 +1,84 @@
 {
-  "generated_at": "2026-11-30T15:11:23.686853+00:00",
+  "generated_at": "2026-12-01T06:30:34.799239+00:00",
   "niche": "Rust",
   "stories": [
     {
-      "id": "rss-6ddd9654",
+      "id": "rss-e1632980",
+      "title": "Cairnflow: a durable execution engine in Rust whose only state is an S3 bucket",
+      "url": "https://users.rust-lang.org/t/cairnflow-a-durable-execution-engine-in-rust-whose-only-state-is-an-s3-bucket/144084",
+      "domain": "users.rust-lang.org",
+      "score": 137.19,
+      "hn_points": null,
+      "source": "rss",
+      "age_hours": 3.09,
+      "published_at": "2026-12-01T03:25:03+00:00",
+      "tldr": "",
+      "heat": 1.0
+    },
+    {
+      "id": "rss-da59edff",
+      "title": "Rill – Exploring Rust-powered infrastructure for Graph Machine Learning",
+      "url": "https://users.rust-lang.org/t/rill-exploring-rust-powered-infrastructure-for-graph-machine-learning/144082",
+      "domain": "users.rust-lang.org",
+      "score": 135.95,
+      "hn_points": null,
+      "source": "rss",
+      "age_hours": 3.41,
+      "published_at": "2026-12-01T03:06:06+00:00",
+      "tldr": "",
+      "heat": 0.991
+    },
+    {
+      "id": "rss-68e33ed7",
+      "title": "Spi3derr CLI based 3D editor / workshop",
+      "url": "https://users.rust-lang.org/t/spi3derr-cli-based-3d-editor-workshop/144078",
+      "domain": "users.rust-lang.org",
+      "score": 117.2,
+      "hn_points": null,
+      "source": "rss",
+      "age_hours": 8.54,
+      "published_at": "2026-11-30T21:57:48+00:00",
+      "tldr": "",
+      "heat": 0.8543
+    },
+    {
+      "id": "rss-b76effef",
       "title": "I'm building roadmaps to learn new topics in Rust",
       "url": "https://users.rust-lang.org/t/im-building-roadmaps-to-learn-new-topics-in-rust/144043",
       "domain": "users.rust-lang.org",
-      "score": 93.39,
+      "score": 60.0,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 16.41,
+      "age_hours": 31.73,
       "published_at": "2026-11-29T22:46:58+00:00",
       "tldr": "",
-      "heat": 1.0
+      "heat": 0.4373
     },
     {
       "id": "hn-50684981",
       "title": "Ask HN: Why bother with new programming languages?",
       "url": "https://news.ycombinator.com/item?id=50684981",
       "domain": "news.ycombinator.com",
-      "score": 48.7,
-      "hn_points": 14,
+      "score": 50.76,
+      "hn_points": 16,
       "tldr": "",
       "source": "hn",
-      "age_hours": 34.8,
+      "age_hours": 50.12,
       "published_at": "2026-11-29T04:23:06+00:00",
-      "heat": 0.5215
+      "heat": 0.37
     },
     {
-      "id": "rss-c85ef0cf",
+      "id": "rss-326b1cf1",
       "title": "Introducing Halcyon, a GPU-accelerated UI framework for Rust",
       "url": "https://users.rust-lang.org/t/introducing-halcyon-a-gpu-accelerated-ui-framework-for-rust/144022",
       "domain": "users.rust-lang.org",
-      "score": 35.9,
+      "score": 23.07,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 49.51,
+      "age_hours": 64.83,
       "published_at": "2026-11-28T13:40:47+00:00",
       "tldr": "",
-      "heat": 0.3844
-    },
-    {
-      "id": "rss-8445664a",
-      "title": "[Show & Tell] MacroMag OS – A Zero-GNU Linux distribution powered by a Rust PID 1 object-oriented shell (VOS) & custom package manager (MUR) for x86_64 & ARM64",
-      "url": "https://users.rust-lang.org/t/show-tell-macromag-os-a-zero-gnu-linux-distribution-powered-by-a-rust-pid-1-object-oriented-shell-vos-custom-package-manager-mur-for-x86-64-arm64/144011",
-      "domain": "users.rust-lang.org",
-      "score": 20.99,
-      "hn_points": null,
-      "source": "rss",
-      "age_hours": 68.09,
-      "published_at": "2026-11-27T19:06:05+00:00",
-      "tldr": "",
-      "heat": 0.2248
-    },
-    {
-      "id": "rss-015eaecc",
-      "title": "The last day of the sale v1.0.0",
-      "url": "https://users.rust-lang.org/t/the-last-day-of-the-sale-v1-0-0/144009",
-      "domain": "users.rust-lang.org",
-      "score": 19.35,
-      "hn_points": null,
-      "source": "rss",
-      "age_hours": 70.92,
-      "published_at": "2026-11-27T16:16:23+00:00",
-      "tldr": "",
-      "heat": 0.2072
+      "heat": 0.1682
     }
   ]
 }
