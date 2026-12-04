@@ -1,32 +1,71 @@
 {
-  "generated_at": "2026-12-04T14:26:03.285833+00:00",
+  "generated_at": "2026-12-04T22:21:33.685447+00:00",
   "niche": "Rust",
   "stories": [
     {
-      "id": "rss-915b64fb",
-      "title": "This Week in Rust 680",
-      "url": "https://this-week-in-rust.org/blog/2026/12/02/this-week-in-rust-680/",
-      "domain": "this-week-in-rust.org",
-      "score": 38.08,
+      "id": "rss-671f5cc3",
+      "title": "RustyNNUE: a chess engine in Rust that makes its own training data and trains its own neural net on the CPU",
+      "url": "https://users.rust-lang.org/t/rustynnue-a-chess-engine-in-rust-that-makes-its-own-training-data-and-trains-its-own-neural-net-on-the-cpu/144195",
+      "domain": "users.rust-lang.org",
+      "score": 147.85,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 57.43,
-      "published_at": "2026-12-02T05:00:00+00:00",
+      "age_hours": 0.5,
+      "published_at": "2026-12-04T21:51:31+00:00",
       "tldr": "",
       "heat": 1.0
     },
     {
-      "id": "rss-21af196f",
+      "id": "rss-fc43d002",
+      "title": "Coldforge: a server-first web framework on Axum (pre-alpha, feedback welcome)",
+      "url": "https://users.rust-lang.org/t/coldforge-a-server-first-web-framework-on-axum-pre-alpha-feedback-welcome/144185",
+      "domain": "users.rust-lang.org",
+      "score": 127.31,
+      "hn_points": null,
+      "source": "rss",
+      "age_hours": 5.68,
+      "published_at": "2026-12-04T16:40:48+00:00",
+      "tldr": "",
+      "heat": 0.8611
+    },
+    {
+      "id": "rss-aa6b07e4",
+      "title": "I built codesweep, a duplicate-code detector in Rust — looking for feedback",
+      "url": "https://users.rust-lang.org/t/i-built-codesweep-a-duplicate-code-detector-in-rust-looking-for-feedback/144183",
+      "domain": "users.rust-lang.org",
+      "score": 123.35,
+      "hn_points": null,
+      "source": "rss",
+      "age_hours": 6.77,
+      "published_at": "2026-12-04T15:35:12+00:00",
+      "tldr": "",
+      "heat": 0.8343
+    },
+    {
+      "id": "rss-191a5638",
+      "title": "This Week in Rust 680",
+      "url": "https://this-week-in-rust.org/blog/2026/12/02/this-week-in-rust-680/",
+      "domain": "this-week-in-rust.org",
+      "score": 30.29,
+      "hn_points": null,
+      "source": "rss",
+      "age_hours": 65.36,
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "tldr": "",
+      "heat": 0.2049
+    },
+    {
+      "id": "rss-04ac1eee",
       "title": "Quokka — a two-pane file manager for Windows built with egui",
       "url": "https://users.rust-lang.org/t/quokka-a-two-pane-file-manager-for-windows-built-with-egui/144115",
       "domain": "users.rust-lang.org",
-      "score": 30.07,
+      "score": 23.92,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 55.65,
+      "age_hours": 63.57,
       "published_at": "2026-12-02T06:47:13+00:00",
       "tldr": "",
-      "heat": 0.7897
+      "heat": 0.1618
     }
   ]
 }
