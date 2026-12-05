@@ -1,32 +1,45 @@
 {
-  "generated_at": "2026-12-05T14:02:08.159726+00:00",
+  "generated_at": "2026-12-05T22:11:00.325359+00:00",
   "niche": "Rust",
   "stories": [
     {
-      "id": "rss-760bac36",
-      "title": "RustyNNUE: a chess engine in Rust that makes its own training data and trains its own neural net on the CPU",
-      "url": "https://users.rust-lang.org/t/rustynnue-a-chess-engine-in-rust-that-makes-its-own-training-data-and-trains-its-own-neural-net-on-the-cpu/144195",
+      "id": "rss-35c595ff",
+      "title": "Ulo: a Rust server framework for HTTP, WebSocket, RPC, gRPC and GraphQL",
+      "url": "https://users.rust-lang.org/t/ulo-a-rust-server-framework-for-http-websocket-rpc-grpc-and-graphql/144217",
       "domain": "users.rust-lang.org",
-      "score": 94.02,
+      "score": 132.48,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 16.18,
-      "published_at": "2026-12-04T21:51:31+00:00",
+      "age_hours": 4.3,
+      "published_at": "2026-12-05T17:52:52+00:00",
       "tldr": "",
       "heat": 1.0
     },
     {
-      "id": "rss-f5d9a479",
+      "id": "rss-19b67891",
+      "title": "RustyNNUE: a chess engine in Rust that makes its own training data and trains its own neural net on the CPU",
+      "url": "https://users.rust-lang.org/t/rustynnue-a-chess-engine-in-rust-that-makes-its-own-training-data-and-trains-its-own-neural-net-on-the-cpu/144195",
+      "domain": "users.rust-lang.org",
+      "score": 74.3,
+      "hn_points": null,
+      "source": "rss",
+      "age_hours": 24.32,
+      "published_at": "2026-12-04T21:51:31+00:00",
+      "tldr": "",
+      "heat": 0.5608
+    },
+    {
+      "id": "rss-477ac857",
       "title": "Coldforge: a server-first web framework on Axum (pre-alpha, feedback welcome)",
       "url": "https://users.rust-lang.org/t/coldforge-a-server-first-web-framework-on-axum-pre-alpha-feedback-welcome/144185",
       "domain": "users.rust-lang.org",
-      "score": 80.96,
+      "score": 63.98,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 21.35,
+      "age_hours": 29.5,
       "published_at": "2026-12-04T16:40:48+00:00",
       "tldr": "",
-      "heat": 0.8611
+      "heat": 0.4829
     }
   ]
 }
