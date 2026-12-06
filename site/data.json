@@ -1,58 +1,58 @@
 {
-  "generated_at": "2026-12-06T03:42:58.751512+00:00",
+  "generated_at": "2026-12-06T12:56:11.615873+00:00",
   "niche": "Rust",
   "stories": [
     {
-      "id": "rss-bd45f92d",
+      "id": "rss-90889995",
       "title": "UVRStem – Building an open-source AI audio separation desktop application with Rust and Tauri",
       "url": "https://users.rust-lang.org/t/uvrstem-building-an-open-source-ai-audio-separation-desktop-application-with-rust-and-tauri/144221",
       "domain": "users.rust-lang.org",
-      "score": 149.04,
+      "score": 114.2,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 0.22,
+      "age_hours": 9.44,
       "published_at": "2026-12-06T03:29:33+00:00",
       "tldr": "",
       "heat": 1.0
     },
     {
-      "id": "rss-d1994cf4",
+      "id": "rss-b446bab9",
       "title": "Ulo: a Rust server framework for HTTP, WebSocket, RPC, gRPC and GraphQL",
       "url": "https://users.rust-lang.org/t/ulo-a-rust-server-framework-for-http-websocket-rpc-grpc-and-graphql/144217",
       "domain": "users.rust-lang.org",
-      "score": 112.91,
+      "score": 86.52,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 9.83,
+      "age_hours": 19.05,
       "published_at": "2026-12-05T17:52:52+00:00",
       "tldr": "",
       "heat": 0.7576
     },
     {
-      "id": "rss-7e80d299",
+      "id": "rss-286506bf",
       "title": "RustyNNUE: a chess engine in Rust that makes its own training data and trains its own neural net on the CPU",
       "url": "https://users.rust-lang.org/t/rustynnue-a-chess-engine-in-rust-that-makes-its-own-training-data-and-trains-its-own-neural-net-on-the-cpu/144195",
       "domain": "users.rust-lang.org",
-      "score": 63.33,
+      "score": 48.52,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 29.86,
+      "age_hours": 39.08,
       "published_at": "2026-12-04T21:51:31+00:00",
       "tldr": "",
       "heat": 0.4249
     },
     {
-      "id": "rss-94a3a9f6",
+      "id": "rss-5466ac6b",
       "title": "Coldforge: a server-first web framework on Axum (pre-alpha, feedback welcome)",
       "url": "https://users.rust-lang.org/t/coldforge-a-server-first-web-framework-on-axum-pre-alpha-feedback-welcome/144185",
       "domain": "users.rust-lang.org",
-      "score": 54.53,
+      "score": 41.78,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 35.04,
+      "age_hours": 44.26,
       "published_at": "2026-12-04T16:40:48+00:00",
       "tldr": "",
-      "heat": 0.3659
+      "heat": 0.3658
     }
   ]
 }
