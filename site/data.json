@@ -1,58 +1,71 @@
 {
-  "generated_at": "2026-12-06T12:56:11.615873+00:00",
+  "generated_at": "2026-12-06T21:08:23.298743+00:00",
   "niche": "Rust",
   "stories": [
     {
-      "id": "rss-90889995",
-      "title": "UVRStem – Building an open-source AI audio separation desktop application with Rust and Tauri",
-      "url": "https://users.rust-lang.org/t/uvrstem-building-an-open-source-ai-audio-separation-desktop-application-with-rust-and-tauri/144221",
+      "id": "rss-32e1fdf9",
+      "title": "ERPForAll: a self-hosted ERP framework in Rust, with no vendor in the middle",
+      "url": "https://users.rust-lang.org/t/erpforall-a-self-hosted-erp-framework-in-rust-with-no-vendor-in-the-middle/144232",
       "domain": "users.rust-lang.org",
-      "score": 114.2,
+      "score": 122.23,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 9.44,
-      "published_at": "2026-12-06T03:29:33+00:00",
+      "age_hours": 7.09,
+      "published_at": "2026-12-06T14:02:57+00:00",
       "tldr": "",
       "heat": 1.0
     },
     {
-      "id": "rss-b446bab9",
+      "id": "rss-c795c0cb",
+      "title": "UVRStem – Building an open-source AI audio separation desktop application with Rust and Tauri",
+      "url": "https://users.rust-lang.org/t/uvrstem-building-an-open-source-ai-audio-separation-desktop-application-with-rust-and-tauri/144221",
+      "domain": "users.rust-lang.org",
+      "score": 90.11,
+      "hn_points": null,
+      "source": "rss",
+      "age_hours": 17.65,
+      "published_at": "2026-12-06T03:29:33+00:00",
+      "tldr": "",
+      "heat": 0.7372
+    },
+    {
+      "id": "rss-faefebeb",
       "title": "Ulo: a Rust server framework for HTTP, WebSocket, RPC, gRPC and GraphQL",
       "url": "https://users.rust-lang.org/t/ulo-a-rust-server-framework-for-http-websocket-rpc-grpc-and-graphql/144217",
       "domain": "users.rust-lang.org",
-      "score": 86.52,
+      "score": 68.27,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 19.05,
+      "age_hours": 27.26,
       "published_at": "2026-12-05T17:52:52+00:00",
       "tldr": "",
-      "heat": 0.7576
+      "heat": 0.5585
     },
     {
-      "id": "rss-286506bf",
+      "id": "rss-edbbea7c",
       "title": "RustyNNUE: a chess engine in Rust that makes its own training data and trains its own neural net on the CPU",
       "url": "https://users.rust-lang.org/t/rustynnue-a-chess-engine-in-rust-that-makes-its-own-training-data-and-trains-its-own-neural-net-on-the-cpu/144195",
       "domain": "users.rust-lang.org",
-      "score": 48.52,
+      "score": 38.29,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 39.08,
+      "age_hours": 47.28,
       "published_at": "2026-12-04T21:51:31+00:00",
       "tldr": "",
-      "heat": 0.4249
+      "heat": 0.3133
     },
     {
-      "id": "rss-5466ac6b",
+      "id": "rss-bc7d7280",
       "title": "Coldforge: a server-first web framework on Axum (pre-alpha, feedback welcome)",
       "url": "https://users.rust-lang.org/t/coldforge-a-server-first-web-framework-on-axum-pre-alpha-feedback-welcome/144185",
       "domain": "users.rust-lang.org",
-      "score": 41.78,
+      "score": 32.97,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 44.26,
+      "age_hours": 52.46,
       "published_at": "2026-12-04T16:40:48+00:00",
       "tldr": "",
-      "heat": 0.3658
+      "heat": 0.2697
     }
   ]
 }
