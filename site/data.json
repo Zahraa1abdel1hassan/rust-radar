@@ -1,84 +1,71 @@
 {
-  "generated_at": "2026-12-07T14:46:17.925095+00:00",
+  "generated_at": "2026-12-08T04:01:11.994425+00:00",
   "niche": "Rust",
   "stories": [
     {
-      "id": "rss-01068355",
-      "title": "ERPForAll: a self-hosted ERP framework in Rust, with no vendor in the middle",
-      "url": "https://users.rust-lang.org/t/erpforall-a-self-hosted-erp-framework-in-rust-with-no-vendor-in-the-middle/144232",
+      "id": "rss-cfa99cee",
+      "title": "Fusion: distributed compilation across Linux PCs (Rust, Apache 2.0)",
+      "url": "https://users.rust-lang.org/t/fusion-distributed-compilation-across-linux-pcs-rust-apache-2-0/144268",
       "domain": "users.rust-lang.org",
-      "score": 73.45,
+      "score": 111.08,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 24.72,
-      "published_at": "2026-12-06T14:02:57+00:00",
+      "age_hours": 10.4,
+      "published_at": "2026-12-07T17:37:03+00:00",
       "tldr": "",
       "heat": 1.0
     },
     {
-      "id": "rss-0a8441b2",
+      "id": "rss-a42456d5",
+      "title": "ERPForAll: a self-hosted ERP framework in Rust, with no vendor in the middle",
+      "url": "https://users.rust-lang.org/t/erpforall-a-self-hosted-erp-framework-in-rust-with-no-vendor-in-the-middle/144232",
+      "domain": "users.rust-lang.org",
+      "score": 50.1,
+      "hn_points": null,
+      "source": "rss",
+      "age_hours": 37.97,
+      "published_at": "2026-12-06T14:02:57+00:00",
+      "tldr": "",
+      "heat": 0.451
+    },
+    {
+      "id": "rss-c3611481",
       "title": "UVRStem – Building an open-source AI audio separation desktop application with Rust and Tauri",
       "url": "https://users.rust-lang.org/t/uvrstem-building-an-open-source-ai-audio-separation-desktop-application-with-rust-and-tauri/144221",
       "domain": "users.rust-lang.org",
-      "score": 54.15,
+      "score": 36.94,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 35.28,
+      "age_hours": 48.53,
       "published_at": "2026-12-06T03:29:33+00:00",
       "tldr": "",
-      "heat": 0.7372
+      "heat": 0.3326
     },
     {
-      "id": "rss-0d2e80ac",
+      "id": "rss-9d3fc884",
       "title": "Ulo: a Rust server framework for HTTP, WebSocket, RPC, gRPC and GraphQL",
       "url": "https://users.rust-lang.org/t/ulo-a-rust-server-framework-for-http-websocket-rpc-grpc-and-graphql/144217",
       "domain": "users.rust-lang.org",
-      "score": 41.02,
+      "score": 27.98,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 44.89,
+      "age_hours": 58.14,
       "published_at": "2026-12-05T17:52:52+00:00",
       "tldr": "",
-      "heat": 0.5585
+      "heat": 0.2519
     },
     {
       "id": "hn-50790461",
       "title": "We don't need SI, we just need programming languages for all the things",
       "url": "https://blog.rabidgremlin.com/",
       "domain": "blog.rabidgremlin.com",
-      "score": 31.25,
+      "score": 17.75,
       "hn_points": 2,
       "tldr": "",
       "source": "hn",
-      "age_hours": 11.83,
+      "age_hours": 25.07,
       "published_at": "2026-12-07T02:56:46+00:00",
-      "heat": 0.4255
-    },
-    {
-      "id": "rss-0895f2c0",
-      "title": "RustyNNUE: a chess engine in Rust that makes its own training data and trains its own neural net on the CPU",
-      "url": "https://users.rust-lang.org/t/rustynnue-a-chess-engine-in-rust-that-makes-its-own-training-data-and-trains-its-own-neural-net-on-the-cpu/144195",
-      "domain": "users.rust-lang.org",
-      "score": 23.01,
-      "hn_points": null,
-      "source": "rss",
-      "age_hours": 64.91,
-      "published_at": "2026-12-04T21:51:31+00:00",
-      "tldr": "",
-      "heat": 0.3133
-    },
-    {
-      "id": "rss-b0ddf610",
-      "title": "Coldforge: a server-first web framework on Axum (pre-alpha, feedback welcome)",
-      "url": "https://users.rust-lang.org/t/coldforge-a-server-first-web-framework-on-axum-pre-alpha-feedback-welcome/144185",
-      "domain": "users.rust-lang.org",
-      "score": 19.81,
-      "hn_points": null,
-      "source": "rss",
-      "age_hours": 70.09,
-      "published_at": "2026-12-04T16:40:48+00:00",
-      "tldr": "",
-      "heat": 0.2697
+      "heat": 0.1598
     }
   ]
 }
