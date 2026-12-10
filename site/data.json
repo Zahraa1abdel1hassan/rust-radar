@@ -1,84 +1,97 @@
 {
-  "generated_at": "2026-12-09T16:00:07.126888+00:00",
+  "generated_at": "2026-12-10T06:12:27.029913+00:00",
   "niche": "Rust",
   "stories": [
     {
-      "id": "rss-37eefe8c",
-      "title": "RustPHP - a PHP-like interpreter written in Rust",
-      "url": "https://users.rust-lang.org/t/rustphp-a-php-like-interpreter-written-in-rust/144296",
-      "domain": "users.rust-lang.org",
-      "score": 132.65,
+      "id": "rss-ba33cd91",
+      "title": "This Week in Rust 681",
+      "url": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
+      "domain": "this-week-in-rust.org",
+      "score": 96.58,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 4.26,
-      "published_at": "2026-12-09T11:44:35+00:00",
+      "age_hours": 25.21,
+      "published_at": "2026-12-09T05:00:00+00:00",
       "tldr": "",
       "heat": 1.0
     },
     {
-      "id": "rss-9833946f",
+      "id": "rss-af0f08f0",
+      "title": "RustPHP - a PHP-like interpreter written in Rust",
+      "url": "https://users.rust-lang.org/t/rustphp-a-php-like-interpreter-written-in-rust/144296",
+      "domain": "users.rust-lang.org",
+      "score": 88.0,
+      "hn_points": null,
+      "source": "rss",
+      "age_hours": 18.46,
+      "published_at": "2026-12-09T11:44:35+00:00",
+      "tldr": "",
+      "heat": 0.9112
+    },
+    {
+      "id": "rss-53277672",
       "title": "Opt-in at the type level",
       "url": "https://users.rust-lang.org/t/opt-in-at-the-type-level/144285",
       "domain": "users.rust-lang.org",
-      "score": 71.21,
+      "score": 47.24,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 25.8,
+      "age_hours": 40.0,
       "published_at": "2026-12-08T14:12:14+00:00",
       "tldr": "",
-      "heat": 0.5368
+      "heat": 0.4891
     },
     {
-      "id": "rss-10c513fd",
+      "id": "rss-eda3fc0b",
       "title": "Dezhban — retries, deadlines, and circuit breakers in Rust",
       "url": "https://users.rust-lang.org/t/dezhban-retries-deadlines-and-circuit-breakers-in-rust/144281",
       "domain": "users.rust-lang.org",
-      "score": 68.09,
+      "score": 45.18,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 27.35,
+      "age_hours": 41.55,
       "published_at": "2026-12-08T12:39:18+00:00",
       "tldr": "",
-      "heat": 0.5133
+      "heat": 0.4678
     },
     {
-      "id": "rss-21b4d6d9",
+      "id": "rss-fe7f968f",
       "title": "Carpathia – schema-driven code generator, now with MariaDB introspection",
       "url": "https://users.rust-lang.org/t/carpathia-schema-driven-code-generator-now-with-mariadb-introspection/144275",
       "domain": "users.rust-lang.org",
-      "score": 55.62,
+      "score": 36.9,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 34.35,
+      "age_hours": 48.56,
       "published_at": "2026-12-08T05:38:51+00:00",
       "tldr": "",
-      "heat": 0.4193
+      "heat": 0.3821
+    },
+    {
+      "id": "rss-78ef86b7",
+      "title": "Fusion: distributed compilation across Linux PCs (Rust, Apache 2.0)",
+      "url": "https://users.rust-lang.org/t/fusion-distributed-compilation-across-linux-pcs-rust-apache-2-0/144268",
+      "domain": "users.rust-lang.org",
+      "score": 26.07,
+      "hn_points": null,
+      "source": "rss",
+      "age_hours": 60.59,
+      "published_at": "2026-12-07T17:37:03+00:00",
+      "tldr": "",
+      "heat": 0.2699
     },
     {
       "id": "hn-50822001",
       "title": "Show HN: Playground the explore – data is code where language postfix purely A",
       "url": "https://bolanguage.github.io/bo/playground/",
       "domain": "bolanguage.github.io",
-      "score": 44.82,
+      "score": 21.41,
       "hn_points": 1,
       "tldr": "",
       "source": "hn",
-      "age_hours": 3.09,
+      "age_hours": 17.3,
       "published_at": "2026-12-09T12:54:29+00:00",
-      "heat": 0.3379
-    },
-    {
-      "id": "rss-67ab6c1e",
-      "title": "Fusion: distributed compilation across Linux PCs (Rust, Apache 2.0)",
-      "url": "https://users.rust-lang.org/t/fusion-distributed-compilation-across-linux-pcs-rust-apache-2-0/144268",
-      "domain": "users.rust-lang.org",
-      "score": 39.29,
-      "hn_points": null,
-      "source": "rss",
-      "age_hours": 46.38,
-      "published_at": "2026-12-07T17:37:03+00:00",
-      "tldr": "",
-      "heat": 0.2962
+      "heat": 0.2217
     }
   ]
 }
