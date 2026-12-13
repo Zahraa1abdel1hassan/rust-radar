@@ -1,84 +1,71 @@
 {
-  "generated_at": "2026-12-12T23:00:36.930079+00:00",
+  "generated_at": "2026-12-13T11:59:22.495947+00:00",
   "niche": "Rust",
   "stories": [
     {
-      "id": "rss-7d7f9d7b",
+      "id": "rss-20d0a5d1",
       "title": "The first alpha version of my small ui framework is available on crates.io now",
       "url": "https://users.rust-lang.org/t/the-first-alpha-version-of-my-small-ui-framework-is-available-on-crates-io-now/144357",
       "domain": "users.rust-lang.org",
-      "score": 69.25,
+      "score": 47.6,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 26.76,
+      "age_hours": 39.74,
       "published_at": "2026-12-11T20:14:50+00:00",
       "tldr": "",
       "heat": 1.0
     },
     {
-      "id": "rss-b3347706",
+      "id": "rss-d8dfd5af",
       "title": "Crymbleui-rs 0.1.1 - a retained, reactive desktop GUI for Rust (MIT)",
       "url": "https://users.rust-lang.org/t/crymbleui-rs-0-1-1-a-retained-reactive-desktop-gui-for-rust-mit/144338",
       "domain": "users.rust-lang.org",
-      "score": 35.15,
+      "score": 24.16,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 50.24,
+      "age_hours": 63.23,
       "published_at": "2026-12-10T20:45:48+00:00",
       "tldr": "",
       "heat": 0.5076
     },
     {
-      "id": "rss-8f6e1bd3",
+      "id": "rss-960d42cb",
       "title": "VeTiS: A networking services platform",
       "url": "https://users.rust-lang.org/t/vetis-a-networking-services-platform/144336",
       "domain": "users.rust-lang.org",
-      "score": 34.2,
+      "score": 23.51,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 51.19,
+      "age_hours": 64.17,
       "published_at": "2026-12-10T19:49:19+00:00",
       "tldr": "",
       "heat": 0.4939
     },
     {
-      "id": "rss-455cfe16",
+      "id": "rss-7d7fcf4b",
       "title": "Chillffi: A Framework for Simple, Isolated, Dynamic FFI in Rust",
       "url": "https://users.rust-lang.org/t/chillffi-a-framework-for-simple-isolated-dynamic-ffi-in-rust/144331",
       "domain": "users.rust-lang.org",
-      "score": 29.77,
+      "score": 20.46,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 55.99,
+      "age_hours": 68.97,
       "published_at": "2026-12-10T15:01:06+00:00",
       "tldr": "",
-      "heat": 0.4299
-    },
-    {
-      "id": "rss-7b2646f8",
-      "title": "Leadership Council update (December 2026)",
-      "url": "https://blog.rust-lang.org/inside-rust/2026/12/10/leadership-council-update/",
-      "domain": "blog.rust-lang.org",
-      "score": 23.15,
-      "hn_points": null,
-      "source": "rss",
-      "age_hours": 71.01,
-      "published_at": "2026-12-10T00:00:00+00:00",
-      "tldr": "",
-      "heat": 0.3343
+      "heat": 0.4298
     },
     {
       "id": "hn-50857170",
       "title": "Show HN: Dazzle – A safe programming language with more aliasing than Rust",
       "url": "https://dazzle-lang.github.io/",
       "domain": "dazzle-lang.github.io",
-      "score": 12.72,
+      "score": 7.59,
       "hn_points": 1,
       "tldr": "",
       "source": "hn",
-      "age_hours": 28.35,
+      "age_hours": 41.33,
       "published_at": "2026-12-11T18:39:46+00:00",
-      "heat": 0.1837
+      "heat": 0.1595
     }
   ]
 }
