@@ -1,58 +1,58 @@
 {
-  "generated_at": "2026-12-14T03:41:35.508303+00:00",
+  "generated_at": "2026-12-14T20:29:13.870077+00:00",
   "niche": "Rust",
   "stories": [
     {
-      "id": "rss-ead60597",
-      "title": "Announcing rintr: a Rust interpreter with Wasm support",
-      "url": "https://users.rust-lang.org/t/announcing-rintr-a-rust-interpreter-with-wasm-support/144393",
+      "id": "rss-258e346b",
+      "title": "Cairnflow + Waymark: Running a 13-service AI agent app on a diskless Rust durable execution engine (1 S3 bucket, 0 DBs)",
+      "url": "https://users.rust-lang.org/t/cairnflow-waymark-running-a-13-service-ai-agent-app-on-a-diskless-rust-durable-execution-engine-1-s3-bucket-0-dbs/144420",
       "domain": "users.rust-lang.org",
-      "score": 103.34,
+      "score": 127.8,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 12.9,
-      "published_at": "2026-12-13T14:47:29+00:00",
+      "age_hours": 5.54,
+      "published_at": "2026-12-14T14:56:30+00:00",
       "tldr": "",
       "heat": 1.0
     },
     {
-      "id": "rss-7c991951",
+      "id": "rss-9faf4df5",
+      "title": "Announcing Orion — A graph-based vector search engine that revisits pruned edges",
+      "url": "https://users.rust-lang.org/t/announcing-orion-a-graph-based-vector-search-engine-that-revisits-pruned-edges/144416",
+      "domain": "users.rust-lang.org",
+      "score": 121.56,
+      "hn_points": null,
+      "source": "rss",
+      "age_hours": 7.28,
+      "published_at": "2026-12-14T13:12:28+00:00",
+      "tldr": "",
+      "heat": 0.9512
+    },
+    {
+      "id": "rss-1292f7ca",
+      "title": "Announcing rintr: a Rust interpreter with Wasm support",
+      "url": "https://users.rust-lang.org/t/announcing-rintr-a-rust-interpreter-with-wasm-support/144393",
+      "domain": "users.rust-lang.org",
+      "score": 63.63,
+      "hn_points": null,
+      "source": "rss",
+      "age_hours": 29.69,
+      "published_at": "2026-12-13T14:47:29+00:00",
+      "tldr": "",
+      "heat": 0.4979
+    },
+    {
+      "id": "rss-24fc9c4c",
       "title": "[CyberMesh] An open-source distributed security intelligence network in Rust (Apache-2.0)",
       "url": "https://users.rust-lang.org/t/cybermesh-an-open-source-distributed-security-intelligence-network-in-rust-apache-2-0/144390",
       "domain": "users.rust-lang.org",
-      "score": 95.35,
+      "score": 58.71,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 15.69,
+      "age_hours": 32.48,
       "published_at": "2026-12-13T12:00:20+00:00",
       "tldr": "",
-      "heat": 0.9227
-    },
-    {
-      "id": "rss-6450cd3b",
-      "title": "The first alpha version of my small ui framework is available on crates.io now",
-      "url": "https://users.rust-lang.org/t/the-first-alpha-version-of-my-small-ui-framework-is-available-on-crates-io-now/144357",
-      "domain": "users.rust-lang.org",
-      "score": 30.24,
-      "hn_points": null,
-      "source": "rss",
-      "age_hours": 55.44,
-      "published_at": "2026-12-11T20:14:50+00:00",
-      "tldr": "",
-      "heat": 0.2926
-    },
-    {
-      "id": "hn-50857170",
-      "title": "Show HN: Dazzle – A safe programming language with more aliasing than Rust",
-      "url": "https://dazzle-lang.github.io/",
-      "domain": "dazzle-lang.github.io",
-      "score": 4.85,
-      "hn_points": 1,
-      "tldr": "",
-      "source": "hn",
-      "age_hours": 57.03,
-      "published_at": "2026-12-11T18:39:46+00:00",
-      "heat": 0.0469
+      "heat": 0.4594
     }
   ]
 }
