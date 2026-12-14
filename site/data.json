@@ -1,71 +1,58 @@
 {
-  "generated_at": "2026-12-13T11:59:22.495947+00:00",
+  "generated_at": "2026-12-14T03:41:35.508303+00:00",
   "niche": "Rust",
   "stories": [
     {
-      "id": "rss-20d0a5d1",
-      "title": "The first alpha version of my small ui framework is available on crates.io now",
-      "url": "https://users.rust-lang.org/t/the-first-alpha-version-of-my-small-ui-framework-is-available-on-crates-io-now/144357",
+      "id": "rss-ead60597",
+      "title": "Announcing rintr: a Rust interpreter with Wasm support",
+      "url": "https://users.rust-lang.org/t/announcing-rintr-a-rust-interpreter-with-wasm-support/144393",
       "domain": "users.rust-lang.org",
-      "score": 47.6,
+      "score": 103.34,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 39.74,
-      "published_at": "2026-12-11T20:14:50+00:00",
+      "age_hours": 12.9,
+      "published_at": "2026-12-13T14:47:29+00:00",
       "tldr": "",
       "heat": 1.0
     },
     {
-      "id": "rss-d8dfd5af",
-      "title": "Crymbleui-rs 0.1.1 - a retained, reactive desktop GUI for Rust (MIT)",
-      "url": "https://users.rust-lang.org/t/crymbleui-rs-0-1-1-a-retained-reactive-desktop-gui-for-rust-mit/144338",
+      "id": "rss-7c991951",
+      "title": "[CyberMesh] An open-source distributed security intelligence network in Rust (Apache-2.0)",
+      "url": "https://users.rust-lang.org/t/cybermesh-an-open-source-distributed-security-intelligence-network-in-rust-apache-2-0/144390",
       "domain": "users.rust-lang.org",
-      "score": 24.16,
+      "score": 95.35,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 63.23,
-      "published_at": "2026-12-10T20:45:48+00:00",
+      "age_hours": 15.69,
+      "published_at": "2026-12-13T12:00:20+00:00",
       "tldr": "",
-      "heat": 0.5076
+      "heat": 0.9227
     },
     {
-      "id": "rss-960d42cb",
-      "title": "VeTiS: A networking services platform",
-      "url": "https://users.rust-lang.org/t/vetis-a-networking-services-platform/144336",
+      "id": "rss-6450cd3b",
+      "title": "The first alpha version of my small ui framework is available on crates.io now",
+      "url": "https://users.rust-lang.org/t/the-first-alpha-version-of-my-small-ui-framework-is-available-on-crates-io-now/144357",
       "domain": "users.rust-lang.org",
-      "score": 23.51,
+      "score": 30.24,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 64.17,
-      "published_at": "2026-12-10T19:49:19+00:00",
+      "age_hours": 55.44,
+      "published_at": "2026-12-11T20:14:50+00:00",
       "tldr": "",
-      "heat": 0.4939
-    },
-    {
-      "id": "rss-7d7fcf4b",
-      "title": "Chillffi: A Framework for Simple, Isolated, Dynamic FFI in Rust",
-      "url": "https://users.rust-lang.org/t/chillffi-a-framework-for-simple-isolated-dynamic-ffi-in-rust/144331",
-      "domain": "users.rust-lang.org",
-      "score": 20.46,
-      "hn_points": null,
-      "source": "rss",
-      "age_hours": 68.97,
-      "published_at": "2026-12-10T15:01:06+00:00",
-      "tldr": "",
-      "heat": 0.4298
+      "heat": 0.2926
     },
     {
       "id": "hn-50857170",
       "title": "Show HN: Dazzle – A safe programming language with more aliasing than Rust",
       "url": "https://dazzle-lang.github.io/",
       "domain": "dazzle-lang.github.io",
-      "score": 7.59,
+      "score": 4.85,
       "hn_points": 1,
       "tldr": "",
       "source": "hn",
-      "age_hours": 41.33,
+      "age_hours": 57.03,
       "published_at": "2026-12-11T18:39:46+00:00",
-      "heat": 0.1595
+      "heat": 0.0469
     }
   ]
 }
