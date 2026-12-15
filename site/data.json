@@ -1,58 +1,71 @@
 {
-  "generated_at": "2026-12-14T20:29:13.870077+00:00",
+  "generated_at": "2026-12-15T15:16:53.178966+00:00",
   "niche": "Rust",
   "stories": [
     {
-      "id": "rss-258e346b",
-      "title": "Cairnflow + Waymark: Running a 13-service AI agent app on a diskless Rust durable execution engine (1 S3 bucket, 0 DBs)",
-      "url": "https://users.rust-lang.org/t/cairnflow-waymark-running-a-13-service-ai-agent-app-on-a-diskless-rust-durable-execution-engine-1-s3-bucket-0-dbs/144420",
+      "id": "rss-e26fc475",
+      "title": "Replacing flume made our actor mailboxes faster",
+      "url": "https://users.rust-lang.org/t/replacing-flume-made-our-actor-mailboxes-faster/144452",
       "domain": "users.rust-lang.org",
-      "score": 127.8,
+      "score": 147.84,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 5.54,
-      "published_at": "2026-12-14T14:56:30+00:00",
+      "age_hours": 0.5,
+      "published_at": "2026-12-15T14:46:41+00:00",
       "tldr": "",
       "heat": 1.0
     },
     {
-      "id": "rss-9faf4df5",
+      "id": "rss-f4c86206",
+      "title": "Cairnflow + Waymark: Running a 13-service AI agent app on a diskless Rust durable execution engine (1 S3 bucket, 0 DBs)",
+      "url": "https://users.rust-lang.org/t/cairnflow-waymark-running-a-13-service-ai-agent-app-on-a-diskless-rust-durable-execution-engine-1-s3-bucket-0-dbs/144420",
+      "domain": "users.rust-lang.org",
+      "score": 74.27,
+      "hn_points": null,
+      "source": "rss",
+      "age_hours": 24.34,
+      "published_at": "2026-12-14T14:56:30+00:00",
+      "tldr": "",
+      "heat": 0.5024
+    },
+    {
+      "id": "rss-bff3380e",
       "title": "Announcing Orion — A graph-based vector search engine that revisits pruned edges",
       "url": "https://users.rust-lang.org/t/announcing-orion-a-graph-based-vector-search-engine-that-revisits-pruned-edges/144416",
       "domain": "users.rust-lang.org",
-      "score": 121.56,
+      "score": 70.64,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 7.28,
+      "age_hours": 26.07,
       "published_at": "2026-12-14T13:12:28+00:00",
       "tldr": "",
-      "heat": 0.9512
+      "heat": 0.4778
     },
     {
-      "id": "rss-1292f7ca",
+      "id": "rss-d08a54bf",
       "title": "Announcing rintr: a Rust interpreter with Wasm support",
       "url": "https://users.rust-lang.org/t/announcing-rintr-a-rust-interpreter-with-wasm-support/144393",
       "domain": "users.rust-lang.org",
-      "score": 63.63,
+      "score": 36.97,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 29.69,
+      "age_hours": 48.49,
       "published_at": "2026-12-13T14:47:29+00:00",
       "tldr": "",
-      "heat": 0.4979
+      "heat": 0.2501
     },
     {
-      "id": "rss-24fc9c4c",
+      "id": "rss-0a3d3fe5",
       "title": "[CyberMesh] An open-source distributed security intelligence network in Rust (Apache-2.0)",
       "url": "https://users.rust-lang.org/t/cybermesh-an-open-source-distributed-security-intelligence-network-in-rust-apache-2-0/144390",
       "domain": "users.rust-lang.org",
-      "score": 58.71,
+      "score": 34.12,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 32.48,
+      "age_hours": 51.27,
       "published_at": "2026-12-13T12:00:20+00:00",
       "tldr": "",
-      "heat": 0.4594
+      "heat": 0.2308
     }
   ]
 }
