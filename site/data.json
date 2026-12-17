@@ -1,97 +1,97 @@
 {
-  "generated_at": "2026-12-17T06:54:46.619407+00:00",
+  "generated_at": "2026-12-17T13:59:49.354918+00:00",
   "niche": "Rust",
   "stories": [
     {
-      "id": "rss-aeeacecc",
-      "title": "This Week in Rust 682",
-      "url": "https://this-week-in-rust.org/blog/2026/12/16/this-week-in-rust-682/",
-      "domain": "this-week-in-rust.org",
-      "score": 94.63,
+      "id": "rss-9c98621d",
+      "title": "Announcing rustup 1.29.4",
+      "url": "https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/",
+      "domain": "blog.rust-lang.org",
+      "score": 133.5,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 25.91,
-      "published_at": "2026-12-16T05:00:00+00:00",
+      "age_hours": 14.0,
+      "published_at": "2026-12-17T00:00:00+00:00",
       "tldr": "",
       "heat": 1.0
     },
     {
-      "id": "rss-3186db58",
+      "id": "rss-1770eb2a",
+      "title": "This Week in Rust 682",
+      "url": "https://this-week-in-rust.org/blog/2026/12/16/this-week-in-rust-682/",
+      "domain": "this-week-in-rust.org",
+      "score": 77.12,
+      "hn_points": null,
+      "source": "rss",
+      "age_hours": 33.0,
+      "published_at": "2026-12-16T05:00:00+00:00",
+      "tldr": "",
+      "heat": 0.5777
+    },
+    {
+      "id": "rss-1a15f9c5",
       "title": "Shardc: distributed Rust compilation, shared cache, and ~90 MB ./target on official rustc + LLVM",
       "url": "https://users.rust-lang.org/t/shardc-distributed-rust-compilation-shared-cache-and-90-mb-target-on-official-rustc-llvm/144492",
       "domain": "users.rust-lang.org",
-      "score": 92.95,
+      "score": 75.75,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 16.57,
+      "age_hours": 23.65,
       "published_at": "2026-12-16T14:20:31+00:00",
       "tldr": "",
-      "heat": 0.9822
+      "heat": 0.5674
     },
     {
-      "id": "rss-7c91c59d",
+      "id": "rss-f52e4202",
       "title": "The GPU abstraction library",
       "url": "https://users.rust-lang.org/t/the-gpu-abstraction-library/144490",
       "domain": "users.rust-lang.org",
-      "score": 88.46,
+      "score": 72.09,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 18.28,
+      "age_hours": 25.37,
       "published_at": "2026-12-16T12:37:38+00:00",
       "tldr": "",
-      "heat": 0.9348
+      "heat": 0.54
     },
     {
-      "id": "rss-b364db89",
+      "id": "rss-3df14749",
       "title": "Isolyn: A policy-driven execution engine for Wasmtime and gVisor",
       "url": "https://users.rust-lang.org/t/isolyn-a-policy-driven-execution-engine-for-wasmtime-and-gvisor/144465",
       "domain": "users.rust-lang.org",
-      "score": 53.92,
+      "score": 43.94,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 35.43,
+      "age_hours": 42.51,
       "published_at": "2026-12-15T19:29:06+00:00",
       "tldr": "",
-      "heat": 0.5698
+      "heat": 0.3291
     },
     {
-      "id": "rss-fc39f213",
+      "id": "rss-da8684df",
       "title": "Replacing flume made our actor mailboxes faster",
       "url": "https://users.rust-lang.org/t/replacing-flume-made-our-actor-mailboxes-faster/144452",
       "domain": "users.rust-lang.org",
-      "score": 47.06,
+      "score": 38.36,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 40.13,
+      "age_hours": 47.22,
       "published_at": "2026-12-15T14:46:41+00:00",
       "tldr": "",
-      "heat": 0.4973
+      "heat": 0.2873
     },
     {
-      "id": "rss-911b9b02",
+      "id": "rss-2c67aad5",
       "title": "Cairnflow + Waymark: Running a 13-service AI agent app on a diskless Rust durable execution engine (1 S3 bucket, 0 DBs)",
       "url": "https://users.rust-lang.org/t/cairnflow-waymark-running-a-13-service-ai-agent-app-on-a-diskless-rust-durable-execution-engine-1-s3-bucket-0-dbs/144420",
       "domain": "users.rust-lang.org",
-      "score": 23.64,
+      "score": 19.27,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 63.97,
+      "age_hours": 71.05,
       "published_at": "2026-12-14T14:56:30+00:00",
       "tldr": "",
-      "heat": 0.2498
-    },
-    {
-      "id": "rss-a7c846b0",
-      "title": "Announcing Orion — A graph-based vector search engine that revisits pruned edges",
-      "url": "https://users.rust-lang.org/t/announcing-orion-a-graph-based-vector-search-engine-that-revisits-pruned-edges/144416",
-      "domain": "users.rust-lang.org",
-      "score": 22.49,
-      "hn_points": null,
-      "source": "rss",
-      "age_hours": 65.7,
-      "published_at": "2026-12-14T13:12:28+00:00",
-      "tldr": "",
-      "heat": 0.2377
+      "heat": 0.1443
     }
   ]
 }
