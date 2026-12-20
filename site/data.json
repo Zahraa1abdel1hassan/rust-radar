@@ -1,110 +1,123 @@
 {
-  "generated_at": "2026-12-20T07:41:07.839585+00:00",
+  "generated_at": "2026-12-20T14:07:30.536518+00:00",
   "niche": "Rust",
   "stories": [
     {
-      "id": "rss-0582e447",
-      "title": "Anthropic's new Rattle PL",
-      "url": "https://users.rust-lang.org/t/anthropics-new-rattle-pl/144569",
+      "id": "rss-8be51dc4",
+      "title": "\"rusthttp\", new Rust HTTP Web Framework, zero-dependency, synchronous HTTP/1.1 server and web toolkit",
+      "url": "https://users.rust-lang.org/t/rusthttp-new-rust-http-web-framework-zero-dependency-synchronous-http-1-1-server-and-web-toolkit/144596",
       "domain": "users.rust-lang.org",
-      "score": 83.12,
+      "score": 134.81,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 20.44,
-      "published_at": "2026-12-19T11:14:40+00:00",
+      "age_hours": 3.7,
+      "published_at": "2026-12-20T10:25:42+00:00",
       "tldr": "",
       "heat": 1.0
     },
     {
-      "id": "rss-6dd37a9a",
+      "id": "rss-9e2a5bcc",
+      "title": "Anthropic's new Rattle PL",
+      "url": "https://users.rust-lang.org/t/anthropics-new-rattle-pl/144569",
+      "domain": "users.rust-lang.org",
+      "score": 69.01,
+      "hn_points": null,
+      "source": "rss",
+      "age_hours": 26.88,
+      "published_at": "2026-12-19T11:14:40+00:00",
+      "tldr": "",
+      "heat": 0.5119
+    },
+    {
+      "id": "rss-6d3128cc",
       "title": "Quildoc v0.2: pure-Rust (#![forbid(unsafe_code)]) library for DOCX, XLSX (read/write/stream), and PDF 1.7 with zero external binaries",
       "url": "https://users.rust-lang.org/t/quildoc-v0-2-pure-rust-forbid-unsafe-code-library-for-docx-xlsx-read-write-stream-and-pdf-1-7-with-zero-external-binaries/144559",
       "domain": "users.rust-lang.org",
-      "score": 61.31,
+      "score": 50.91,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 30.98,
+      "age_hours": 37.42,
       "published_at": "2026-12-19T00:42:30+00:00",
       "tldr": "",
-      "heat": 0.7376
+      "heat": 0.3776
     },
     {
       "id": "hn-50972402",
       "title": "New programming language that beats Python and C",
       "url": "https://news.ycombinator.com/item?id=50972402",
       "domain": "news.ycombinator.com",
-      "score": 49.95,
+      "score": 39.09,
       "hn_points": 5,
       "tldr": "",
       "source": "hn",
-      "age_hours": 6.2,
+      "age_hours": 12.64,
       "published_at": "2026-12-20T01:29:09+00:00",
-      "heat": 0.6009
+      "heat": 0.29
     },
     {
-      "id": "rss-f777fd4e",
+      "id": "rss-67a4f2b1",
       "title": "Looking for Rust contributors (and scoped maintainers) on stoa-gateway — 4 self-contained help-wanted issues",
       "url": "https://users.rust-lang.org/t/looking-for-rust-contributors-and-scoped-maintainers-on-stoa-gateway-4-self-contained-help-wanted-issues/144535",
       "domain": "users.rust-lang.org",
-      "score": 40.67,
+      "score": 33.77,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 45.19,
+      "age_hours": 51.63,
       "published_at": "2026-12-18T10:29:46+00:00",
       "tldr": "",
-      "heat": 0.4893
+      "heat": 0.2505
     },
     {
-      "id": "rss-7dad87ce",
+      "id": "rss-b979c426",
       "title": "crates.io: API changes for crate versions",
       "url": "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/",
       "domain": "blog.rust-lang.org",
-      "score": 40.05,
+      "score": 33.25,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 55.68,
+      "age_hours": 62.12,
       "published_at": "2026-12-18T00:00:00+00:00",
       "tldr": "",
-      "heat": 0.4818
+      "heat": 0.2466
     },
     {
-      "id": "rss-c0cf8cd3",
+      "id": "rss-3a6d8662",
       "title": "Warden: an open-source Linux host security & runtime detection agent in Rust + CO-RE eBPF",
       "url": "https://users.rust-lang.org/t/warden-an-open-source-linux-host-security-runtime-detection-agent-in-rust-co-re-ebpf/144525",
       "domain": "users.rust-lang.org",
-      "score": 24.69,
+      "score": 20.5,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 62.47,
+      "age_hours": 68.91,
       "published_at": "2026-12-17T17:12:54+00:00",
       "tldr": "",
-      "heat": 0.297
+      "heat": 0.1521
     },
     {
       "id": "hn-50937712",
       "title": "Show HN: profiler-md – Let your coding agent read performance profiles",
       "url": "https://github.com/TomerAberbach/profiler-md",
       "domain": "github.com",
-      "score": 7.25,
+      "score": 6.86,
       "hn_points": 2,
       "tldr": "",
       "source": "hn",
-      "age_hours": 63.82,
+      "age_hours": 70.26,
       "published_at": "2026-12-17T15:52:11+00:00",
-      "heat": 0.0872
+      "heat": 0.0509
     },
     {
       "id": "hn-50941442",
       "title": "Show HN: DBOS Rust – Postgres-Native Durable Execution in Rust",
       "url": "https://github.com/dbos-inc/dbos-transact-rust",
       "domain": "github.com",
-      "score": 4.57,
+      "score": 4.08,
       "hn_points": 1,
       "tldr": "",
       "source": "hn",
-      "age_hours": 59.92,
+      "age_hours": 66.36,
       "published_at": "2026-12-17T19:45:40+00:00",
-      "heat": 0.055
+      "heat": 0.0303
     }
   ]
 }
