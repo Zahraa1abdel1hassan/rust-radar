@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-20T23:07:27.714284+00:00",
+  "generated_at": "2026-12-21T04:21:31.485778+00:00",
   "niche": "Rust",
   "stories": [
     {
-      "id": "rss-fa767a1f",
+      "id": "rss-7f0fe99b",
       "title": "I built a 7.5MB Rust PPTX/SVG/PDF layout engine because AI kept messing up python-pptx for my work decks",
       "url": "https://users.rust-lang.org/t/i-built-a-7-5mb-rust-pptx-svg-pdf-layout-engine-because-ai-kept-messing-up-python-pptx-for-my-work-decks/144603",
       "domain": "users.rust-lang.org",
-      "score": 116.35,
+      "score": 100.03,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 8.8,
+      "age_hours": 14.03,
       "published_at": "2026-12-20T14:19:41+00:00",
       "tldr": "",
       "heat": 1.0
     },
     {
-      "id": "rss-3d44a078",
+      "id": "rss-c4af952d",
       "title": "Anthropic's new Rattle PL",
       "url": "https://users.rust-lang.org/t/anthropics-new-rattle-pl/144569",
       "domain": "users.rust-lang.org",
-      "score": 53.22,
+      "score": 45.75,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 35.88,
+      "age_hours": 41.11,
       "published_at": "2026-12-19T11:14:40+00:00",
       "tldr": "",
       "heat": 0.4574
     },
     {
-      "id": "rss-12884856",
+      "id": "rss-5e2be822",
       "title": "Quildoc v0.2: pure-Rust (#![forbid(unsafe_code)]) library for DOCX, XLSX (read/write/stream), and PDF 1.7 with zero external binaries",
       "url": "https://users.rust-lang.org/t/quildoc-v0-2-pure-rust-forbid-unsafe-code-library-for-docx-xlsx-read-write-stream-and-pdf-1-7-with-zero-external-binaries/144559",
       "domain": "users.rust-lang.org",
-      "score": 39.26,
+      "score": 33.75,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 46.42,
+      "age_hours": 51.65,
       "published_at": "2026-12-19T00:42:30+00:00",
       "tldr": "",
       "heat": 0.3374
@@ -46,39 +46,26 @@
       "title": "New programming language that beats Python and C",
       "url": "https://news.ycombinator.com/item?id=50972402",
       "domain": "news.ycombinator.com",
-      "score": 29.33,
+      "score": 25.59,
       "hn_points": 5,
       "tldr": "",
       "source": "hn",
-      "age_hours": 21.64,
+      "age_hours": 26.87,
       "published_at": "2026-12-20T01:29:09+00:00",
-      "heat": 0.2521
+      "heat": 0.2558
     },
     {
-      "id": "rss-4420e7db",
+      "id": "rss-50963a89",
       "title": "Looking for Rust contributors (and scoped maintainers) on stoa-gateway — 4 self-contained help-wanted issues",
       "url": "https://users.rust-lang.org/t/looking-for-rust-contributors-and-scoped-maintainers-on-stoa-gateway-4-self-contained-help-wanted-issues/144535",
       "domain": "users.rust-lang.org",
-      "score": 26.04,
+      "score": 22.39,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 60.63,
+      "age_hours": 65.86,
       "published_at": "2026-12-18T10:29:46+00:00",
       "tldr": "",
       "heat": 0.2238
-    },
-    {
-      "id": "rss-5eb7c9f0",
-      "title": "crates.io: API changes for crate versions",
-      "url": "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/",
-      "domain": "blog.rust-lang.org",
-      "score": 25.64,
-      "hn_points": null,
-      "source": "rss",
-      "age_hours": 71.12,
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "tldr": "",
-      "heat": 0.2204
     }
   ]
 }
