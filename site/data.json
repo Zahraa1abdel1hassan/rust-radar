@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-21T04:21:31.485778+00:00",
+  "generated_at": "2026-12-21T12:39:53.583875+00:00",
   "niche": "Rust",
   "stories": [
     {
-      "id": "rss-7f0fe99b",
+      "id": "rss-59d8d2d9",
       "title": "I built a 7.5MB Rust PPTX/SVG/PDF layout engine because AI kept messing up python-pptx for my work decks",
       "url": "https://users.rust-lang.org/t/i-built-a-7-5mb-rust-pptx-svg-pdf-layout-engine-because-ai-kept-messing-up-python-pptx-for-my-work-decks/144603",
       "domain": "users.rust-lang.org",
-      "score": 100.03,
+      "score": 78.69,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 14.03,
+      "age_hours": 22.34,
       "published_at": "2026-12-20T14:19:41+00:00",
       "tldr": "",
       "heat": 1.0
     },
     {
-      "id": "rss-c4af952d",
+      "id": "rss-6099c788",
       "title": "Anthropic's new Rattle PL",
       "url": "https://users.rust-lang.org/t/anthropics-new-rattle-pl/144569",
       "domain": "users.rust-lang.org",
-      "score": 45.75,
+      "score": 35.99,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 41.11,
+      "age_hours": 49.42,
       "published_at": "2026-12-19T11:14:40+00:00",
       "tldr": "",
       "heat": 0.4574
     },
     {
-      "id": "rss-5e2be822",
+      "id": "rss-be2571d6",
       "title": "Quildoc v0.2: pure-Rust (#![forbid(unsafe_code)]) library for DOCX, XLSX (read/write/stream), and PDF 1.7 with zero external binaries",
       "url": "https://users.rust-lang.org/t/quildoc-v0-2-pure-rust-forbid-unsafe-code-library-for-docx-xlsx-read-write-stream-and-pdf-1-7-with-zero-external-binaries/144559",
       "domain": "users.rust-lang.org",
-      "score": 33.75,
+      "score": 26.55,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 51.65,
+      "age_hours": 59.96,
       "published_at": "2026-12-19T00:42:30+00:00",
       "tldr": "",
       "heat": 0.3374
@@ -46,26 +46,13 @@
       "title": "New programming language that beats Python and C",
       "url": "https://news.ycombinator.com/item?id=50972402",
       "domain": "news.ycombinator.com",
-      "score": 25.59,
+      "score": 21.55,
       "hn_points": 5,
       "tldr": "",
       "source": "hn",
-      "age_hours": 26.87,
+      "age_hours": 35.18,
       "published_at": "2026-12-20T01:29:09+00:00",
-      "heat": 0.2558
-    },
-    {
-      "id": "rss-50963a89",
-      "title": "Looking for Rust contributors (and scoped maintainers) on stoa-gateway — 4 self-contained help-wanted issues",
-      "url": "https://users.rust-lang.org/t/looking-for-rust-contributors-and-scoped-maintainers-on-stoa-gateway-4-self-contained-help-wanted-issues/144535",
-      "domain": "users.rust-lang.org",
-      "score": 22.39,
-      "hn_points": null,
-      "source": "rss",
-      "age_hours": 65.86,
-      "published_at": "2026-12-18T10:29:46+00:00",
-      "tldr": "",
-      "heat": 0.2238
+      "heat": 0.2739
     }
   ]
 }
