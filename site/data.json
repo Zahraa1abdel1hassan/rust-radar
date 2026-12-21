@@ -1,58 +1,97 @@
 {
-  "generated_at": "2026-12-21T12:39:53.583875+00:00",
+  "generated_at": "2026-12-21T21:28:47.500950+00:00",
   "niche": "Rust",
   "stories": [
     {
-      "id": "rss-59d8d2d9",
-      "title": "I built a 7.5MB Rust PPTX/SVG/PDF layout engine because AI kept messing up python-pptx for my work decks",
-      "url": "https://users.rust-lang.org/t/i-built-a-7-5mb-rust-pptx-svg-pdf-layout-engine-because-ai-kept-messing-up-python-pptx-for-my-work-decks/144603",
+      "id": "rss-2920faa6",
+      "title": "Ruxel Studio v0.7.1 — Open-source visual UI builder in VS Code for Iced, egui, Slint, and Dioxus",
+      "url": "https://users.rust-lang.org/t/ruxel-studio-v0-7-1-open-source-visual-ui-builder-in-vs-code-for-iced-egui-slint-and-dioxus/144646",
       "domain": "users.rust-lang.org",
-      "score": 78.69,
+      "score": 139.89,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 22.34,
-      "published_at": "2026-12-20T14:19:41+00:00",
+      "age_hours": 2.42,
+      "published_at": "2026-12-21T19:03:46+00:00",
       "tldr": "",
       "heat": 1.0
     },
     {
-      "id": "rss-6099c788",
+      "id": "rss-2a21d1fa",
+      "title": "Lualift - Experimental Lua 5.5 runtime powered by Cranelift JIT",
+      "url": "https://users.rust-lang.org/t/lualift-experimental-lua-5-5-runtime-powered-by-cranelift-jit/144641",
+      "domain": "users.rust-lang.org",
+      "score": 130.28,
+      "hn_points": null,
+      "source": "rss",
+      "age_hours": 4.88,
+      "published_at": "2026-12-21T16:35:52+00:00",
+      "tldr": "",
+      "heat": 0.9313
+    },
+    {
+      "id": "rss-ae4b2176",
+      "title": "Program management in Fall 2026",
+      "url": "https://blog.rust-lang.org/inside-rust/2026/12/21/program-management-2026-fall/",
+      "domain": "blog.rust-lang.org",
+      "score": 96.8,
+      "hn_points": null,
+      "source": "rss",
+      "age_hours": 21.48,
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "tldr": "",
+      "heat": 0.692
+    },
+    {
+      "id": "rss-675e0bf3",
+      "title": "I built a 7.5MB Rust PPTX/SVG/PDF layout engine because AI kept messing up python-pptx for my work decks",
+      "url": "https://users.rust-lang.org/t/i-built-a-7-5mb-rust-pptx-svg-pdf-layout-engine-because-ai-kept-messing-up-python-pptx-for-my-work-decks/144603",
+      "domain": "users.rust-lang.org",
+      "score": 61.01,
+      "hn_points": null,
+      "source": "rss",
+      "age_hours": 31.15,
+      "published_at": "2026-12-20T14:19:41+00:00",
+      "tldr": "",
+      "heat": 0.4361
+    },
+    {
+      "id": "rss-8032fd71",
       "title": "Anthropic's new Rattle PL",
       "url": "https://users.rust-lang.org/t/anthropics-new-rattle-pl/144569",
       "domain": "users.rust-lang.org",
-      "score": 35.99,
+      "score": 27.9,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 49.42,
+      "age_hours": 58.23,
       "published_at": "2026-12-19T11:14:40+00:00",
       "tldr": "",
-      "heat": 0.4574
+      "heat": 0.1994
     },
     {
-      "id": "rss-be2571d6",
+      "id": "rss-cd5fcefb",
       "title": "Quildoc v0.2: pure-Rust (#![forbid(unsafe_code)]) library for DOCX, XLSX (read/write/stream), and PDF 1.7 with zero external binaries",
       "url": "https://users.rust-lang.org/t/quildoc-v0-2-pure-rust-forbid-unsafe-code-library-for-docx-xlsx-read-write-stream-and-pdf-1-7-with-zero-external-binaries/144559",
       "domain": "users.rust-lang.org",
-      "score": 26.55,
+      "score": 20.58,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 59.96,
+      "age_hours": 68.77,
       "published_at": "2026-12-19T00:42:30+00:00",
       "tldr": "",
-      "heat": 0.3374
+      "heat": 0.1471
     },
     {
       "id": "hn-50972402",
       "title": "New programming language that beats Python and C",
       "url": "https://news.ycombinator.com/item?id=50972402",
       "domain": "news.ycombinator.com",
-      "score": 21.55,
+      "score": 18.94,
       "hn_points": 5,
       "tldr": "",
       "source": "hn",
-      "age_hours": 35.18,
+      "age_hours": 43.99,
       "published_at": "2026-12-20T01:29:09+00:00",
-      "heat": 0.2739
+      "heat": 0.1354
     }
   ]
 }
