@@ -1,97 +1,110 @@
 {
-  "generated_at": "2026-12-23T05:01:42.683894+00:00",
+  "generated_at": "2026-12-23T13:13:22.528463+00:00",
   "niche": "Rust",
   "stories": [
     {
-      "id": "rss-687f2e74",
-      "title": "I'm building an experimental programming language and compiler in Rust that lowers to LLVM IR",
-      "url": "https://users.rust-lang.org/t/im-building-an-experimental-programming-language-and-compiler-in-rust-that-lowers-to-llvm-ir/144660",
+      "id": "rss-53627088",
+      "title": "Rateguard 0.11: a global rate limit for a Rust fleet, without Redis",
+      "url": "https://users.rust-lang.org/t/rateguard-0-11-a-global-rate-limit-for-a-rust-fleet-without-redis/144703",
       "domain": "users.rust-lang.org",
-      "score": 88.36,
+      "score": 126.12,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 18.32,
-      "published_at": "2026-12-22T10:42:12+00:00",
+      "age_hours": 6.01,
+      "published_at": "2026-12-23T07:13:01+00:00",
       "tldr": "",
       "heat": 1.0
     },
     {
-      "id": "rss-eb2907bf",
+      "id": "rss-efed275e",
+      "title": "I'm building an experimental programming language and compiler in Rust that lowers to LLVM IR",
+      "url": "https://users.rust-lang.org/t/im-building-an-experimental-programming-language-and-compiler-in-rust-that-lowers-to-llvm-ir/144660",
+      "domain": "users.rust-lang.org",
+      "score": 69.74,
+      "hn_points": null,
+      "source": "rss",
+      "age_hours": 26.52,
+      "published_at": "2026-12-22T10:42:12+00:00",
+      "tldr": "",
+      "heat": 0.553
+    },
+    {
+      "id": "rss-adc06f9a",
       "title": "Pqm 0.8.0 post-quantum package signing with a hash-based root of trust",
       "url": "https://users.rust-lang.org/t/pqm-0-8-0-post-quantum-package-signing-with-a-hash-based-root-of-trust/144655",
       "domain": "users.rust-lang.org",
-      "score": 69.75,
+      "score": 55.05,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 26.51,
+      "age_hours": 34.71,
       "published_at": "2026-12-22T02:30:52+00:00",
       "tldr": "",
-      "heat": 0.7894
+      "heat": 0.4365
     },
     {
-      "id": "rss-d246c472",
+      "id": "rss-d4915bc7",
       "title": "Ryft: JAX-style Tracing, Automatic Differentiation, and JIT Compilation for Generic Rust Functions",
       "url": "https://users.rust-lang.org/t/ryft-jax-style-tracing-automatic-differentiation-and-jit-compilation-for-generic-rust-functions/144651",
       "domain": "users.rust-lang.org",
-      "score": 66.05,
+      "score": 52.13,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 28.4,
+      "age_hours": 36.6,
       "published_at": "2026-12-22T00:37:30+00:00",
       "tldr": "",
-      "heat": 0.7475
+      "heat": 0.4133
     },
     {
-      "id": "rss-cad6e01d",
+      "id": "rss-78900028",
       "title": "Ruxel Studio v0.7.1 — Open-source visual UI builder in VS Code for Iced, egui, Slint, and Dioxus",
       "url": "https://users.rust-lang.org/t/ruxel-studio-v0-7-1-open-source-visual-ui-builder-in-vs-code-for-iced-egui-slint-and-dioxus/144646",
       "domain": "users.rust-lang.org",
-      "score": 56.24,
+      "score": 44.39,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 33.96,
+      "age_hours": 42.16,
       "published_at": "2026-12-21T19:03:46+00:00",
       "tldr": "",
-      "heat": 0.6365
+      "heat": 0.352
     },
     {
-      "id": "rss-c9f0ff9d",
+      "id": "rss-0538ddcd",
       "title": "Lualift - Experimental Lua 5.5 runtime powered by Cranelift JIT",
       "url": "https://users.rust-lang.org/t/lualift-experimental-lua-5-5-runtime-powered-by-cranelift-jit/144641",
       "domain": "users.rust-lang.org",
-      "score": 52.38,
+      "score": 41.34,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 36.43,
+      "age_hours": 44.62,
       "published_at": "2026-12-21T16:35:52+00:00",
       "tldr": "",
-      "heat": 0.5928
+      "heat": 0.3278
     },
     {
-      "id": "rss-07ee9779",
+      "id": "rss-cc2d363a",
       "title": "Program management in Fall 2026",
       "url": "https://blog.rust-lang.org/inside-rust/2026/12/21/program-management-2026-fall/",
       "domain": "blog.rust-lang.org",
-      "score": 38.92,
+      "score": 30.72,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 53.03,
+      "age_hours": 61.22,
       "published_at": "2026-12-21T00:00:00+00:00",
       "tldr": "",
-      "heat": 0.4405
+      "heat": 0.2436
     },
     {
-      "id": "rss-249d718d",
+      "id": "rss-e1b3d973",
       "title": "I built a 7.5MB Rust PPTX/SVG/PDF layout engine because AI kept messing up python-pptx for my work decks",
       "url": "https://users.rust-lang.org/t/i-built-a-7-5mb-rust-pptx-svg-pdf-layout-engine-because-ai-kept-messing-up-python-pptx-for-my-work-decks/144603",
       "domain": "users.rust-lang.org",
-      "score": 24.53,
+      "score": 19.36,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 62.7,
+      "age_hours": 70.89,
       "published_at": "2026-12-20T14:19:41+00:00",
       "tldr": "",
-      "heat": 0.2776
+      "heat": 0.1535
     }
   ]
 }
