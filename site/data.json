@@ -1,58 +1,58 @@
 {
-  "generated_at": "2026-12-26T17:25:19.697797+00:00",
+  "generated_at": "2026-12-26T21:28:06.967729+00:00",
   "niche": "Rust",
   "stories": [
-    {
-      "id": "rss-98ff100b",
-      "title": "Teatro: virtual actor framework for Rust, from a cloud cluster to a microcontroller",
-      "url": "https://users.rust-lang.org/t/teatro-virtual-actor-framework-for-rust-from-a-cloud-cluster-to-a-microcontroller/144750",
-      "domain": "users.rust-lang.org",
-      "score": 74.02,
-      "hn_points": null,
-      "source": "rss",
-      "age_hours": 24.46,
-      "published_at": "2026-12-25T16:57:57+00:00",
-      "tldr": "",
-      "heat": 1.0
-    },
     {
       "id": "hn-51063238",
       "title": "Ask HN: What is with the whole stop reading code posts?",
       "url": "https://news.ycombinator.com/item?id=51063238",
       "domain": "news.ycombinator.com",
-      "score": 65.97,
-      "hn_points": 6,
+      "score": 643.97,
+      "hn_points": 202,
       "tldr": "",
       "source": "hn",
-      "age_hours": 0.72,
+      "age_hours": 4.76,
       "published_at": "2026-12-26T16:42:17+00:00",
-      "heat": 0.8912
+      "heat": 1.0
     },
     {
-      "id": "rss-8c6d5415",
+      "id": "rss-45880568",
+      "title": "Teatro: virtual actor framework for Rust, from a cloud cluster to a microcontroller",
+      "url": "https://users.rust-lang.org/t/teatro-virtual-actor-framework-for-rust-from-a-cloud-cluster-to-a-microcontroller/144750",
+      "domain": "users.rust-lang.org",
+      "score": 65.86,
+      "hn_points": null,
+      "source": "rss",
+      "age_hours": 28.5,
+      "published_at": "2026-12-25T16:57:57+00:00",
+      "tldr": "",
+      "heat": 0.1023
+    },
+    {
+      "id": "rss-7dba443b",
       "title": "Announcing Rust 1.101.0",
       "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
       "domain": "blog.rust-lang.org",
-      "score": 30.23,
+      "score": 26.9,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 65.42,
+      "age_hours": 69.47,
       "published_at": "2026-12-24T00:00:00+00:00",
       "tldr": "",
-      "heat": 0.4084
+      "heat": 0.0418
     },
     {
       "id": "hn-51053371",
       "title": "Show HN: Omega – High Performance Proof-Checked Systems Language",
       "url": "https://www.youtube.com/watch?v=gxDSO-GolFw",
       "domain": "youtube.com",
-      "score": 17.72,
+      "score": 14.65,
       "hn_points": 1,
       "tldr": "",
       "source": "hn",
-      "age_hours": 21.17,
+      "age_hours": 25.22,
       "published_at": "2026-12-25T20:15:08+00:00",
-      "heat": 0.2394
+      "heat": 0.0227
     }
   ]
 }
