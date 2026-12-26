@@ -1,97 +1,97 @@
 {
-  "generated_at": "2026-12-25T23:43:42.661473+00:00",
+  "generated_at": "2026-12-26T04:52:44.657864+00:00",
   "niche": "Rust",
   "stories": [
     {
-      "id": "rss-f82cd6a2",
+      "id": "rss-6c116b6e",
       "title": "Teatro: virtual actor framework for Rust, from a cloud cluster to a microcontroller",
       "url": "https://users.rust-lang.org/t/teatro-virtual-actor-framework-for-rust-from-a-cloud-cluster-to-a-microcontroller/144750",
       "domain": "users.rust-lang.org",
-      "score": 123.39,
+      "score": 106.34,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 6.76,
+      "age_hours": 11.91,
       "published_at": "2026-12-25T16:57:57+00:00",
       "tldr": "",
       "heat": 1.0
     },
     {
-      "id": "rss-8764f9ce",
+      "id": "rss-d99224c5",
       "title": "Announcing Rust 1.101.0",
       "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
       "domain": "blog.rust-lang.org",
-      "score": 50.4,
+      "score": 43.43,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 47.73,
+      "age_hours": 52.88,
       "published_at": "2026-12-24T00:00:00+00:00",
       "tldr": "",
-      "heat": 0.4085
+      "heat": 0.4084
     },
     {
       "id": "hn-51053371",
       "title": "Show HN: Omega – High Performance Proof-Checked Systems Language",
       "url": "https://www.youtube.com/watch?v=gxDSO-GolFw",
       "domain": "youtube.com",
-      "score": 43.9,
+      "score": 33.38,
       "hn_points": 1,
       "tldr": "",
       "source": "hn",
-      "age_hours": 3.48,
+      "age_hours": 8.63,
       "published_at": "2026-12-25T20:15:08+00:00",
-      "heat": 0.3558
+      "heat": 0.3139
     },
     {
-      "id": "rss-ba01d6b3",
+      "id": "rss-98934362",
       "title": "[ANN] ferroboot 0.2: batteries-included backend framework (Spring Boot-style, on axum)",
       "url": "https://users.rust-lang.org/t/ann-ferroboot-0-2-batteries-included-backend-framework-spring-boot-style-on-axum/144716",
       "domain": "users.rust-lang.org",
-      "score": 29.83,
+      "score": 25.7,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 55.93,
+      "age_hours": 61.08,
       "published_at": "2026-12-23T15:47:58+00:00",
       "tldr": "",
-      "heat": 0.2418
+      "heat": 0.2417
     },
     {
-      "id": "rss-1e4864fb",
+      "id": "rss-accf2820",
       "title": "I spent a year building a fast mesh geometry library in Rust and planned to sell it. Today I'm releasing it under MIT",
       "url": "https://users.rust-lang.org/t/i-spent-a-year-building-a-fast-mesh-geometry-library-in-rust-and-planned-to-sell-it-today-im-releasing-it-under-mit/144715",
       "domain": "users.rust-lang.org",
-      "score": 29.38,
+      "score": 25.32,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 56.45,
+      "age_hours": 61.6,
       "published_at": "2026-12-23T15:16:50+00:00",
       "tldr": "",
       "heat": 0.2381
     },
     {
-      "id": "rss-bc9091c1",
+      "id": "rss-e86fbd8e",
       "title": "This Week in Rust 683",
       "url": "https://this-week-in-rust.org/blog/2026/12/23/this-week-in-rust-683/",
       "domain": "this-week-in-rust.org",
-      "score": 29.11,
+      "score": 25.09,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 66.73,
+      "age_hours": 71.88,
       "published_at": "2026-12-23T05:00:00+00:00",
       "tldr": "",
       "heat": 0.2359
     },
     {
-      "id": "rss-c03e0f14",
+      "id": "rss-1c6172f2",
       "title": "Rateguard 0.11: a global rate limit for a Rust fleet, without Redis",
       "url": "https://users.rust-lang.org/t/rateguard-0-11-a-global-rate-limit-for-a-rust-fleet-without-redis/144703",
       "domain": "users.rust-lang.org",
-      "score": 23.28,
+      "score": 20.06,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 64.51,
+      "age_hours": 69.66,
       "published_at": "2026-12-23T07:13:01+00:00",
       "tldr": "",
-      "heat": 0.1887
+      "heat": 0.1886
     }
   ]
 }
