@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:28:06.967729+00:00",
+  "generated_at": "2026-12-27T01:13:31.376408+00:00",
   "niche": "Rust",
   "stories": [
     {
@@ -7,52 +7,39 @@
       "title": "Ask HN: What is with the whole stop reading code posts?",
       "url": "https://news.ycombinator.com/item?id=51063238",
       "domain": "news.ycombinator.com",
-      "score": 643.97,
-      "hn_points": 202,
+      "score": 846.56,
+      "hn_points": 272,
       "tldr": "",
       "source": "hn",
-      "age_hours": 4.76,
+      "age_hours": 8.52,
       "published_at": "2026-12-26T16:42:17+00:00",
       "heat": 1.0
     },
     {
-      "id": "rss-45880568",
+      "id": "rss-3d1f21c6",
       "title": "Teatro: virtual actor framework for Rust, from a cloud cluster to a microcontroller",
       "url": "https://users.rust-lang.org/t/teatro-virtual-actor-framework-for-rust-from-a-cloud-cluster-to-a-microcontroller/144750",
       "domain": "users.rust-lang.org",
-      "score": 65.86,
+      "score": 59.09,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 28.5,
+      "age_hours": 32.26,
       "published_at": "2026-12-25T16:57:57+00:00",
       "tldr": "",
-      "heat": 0.1023
-    },
-    {
-      "id": "rss-7dba443b",
-      "title": "Announcing Rust 1.101.0",
-      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
-      "domain": "blog.rust-lang.org",
-      "score": 26.9,
-      "hn_points": null,
-      "source": "rss",
-      "age_hours": 69.47,
-      "published_at": "2026-12-24T00:00:00+00:00",
-      "tldr": "",
-      "heat": 0.0418
+      "heat": 0.0698
     },
     {
       "id": "hn-51053371",
       "title": "Show HN: Omega – High Performance Proof-Checked Systems Language",
       "url": "https://www.youtube.com/watch?v=gxDSO-GolFw",
       "domain": "youtube.com",
-      "score": 14.65,
-      "hn_points": 1,
+      "score": 15.38,
+      "hn_points": 2,
       "tldr": "",
       "source": "hn",
-      "age_hours": 25.22,
+      "age_hours": 28.97,
       "published_at": "2026-12-25T20:15:08+00:00",
-      "heat": 0.0227
+      "heat": 0.0182
     }
   ]
 }
