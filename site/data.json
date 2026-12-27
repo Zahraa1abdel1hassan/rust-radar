@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T01:13:31.376408+00:00",
+  "generated_at": "2026-12-27T08:19:32.490999+00:00",
   "niche": "Rust",
   "stories": [
     {
@@ -7,39 +7,52 @@
       "title": "Ask HN: What is with the whole stop reading code posts?",
       "url": "https://news.ycombinator.com/item?id=51063238",
       "domain": "news.ycombinator.com",
-      "score": 846.56,
-      "hn_points": 272,
+      "score": 926.28,
+      "hn_points": 302,
       "tldr": "",
       "source": "hn",
-      "age_hours": 8.52,
+      "age_hours": 15.62,
       "published_at": "2026-12-26T16:42:17+00:00",
       "heat": 1.0
     },
     {
-      "id": "rss-3d1f21c6",
+      "id": "rss-b58c96ae",
+      "title": "Transit: Type safe RPC",
+      "url": "https://users.rust-lang.org/t/transit-type-safe-rpc/144774",
+      "domain": "users.rust-lang.org",
+      "score": 123.32,
+      "hn_points": null,
+      "source": "rss",
+      "age_hours": 6.78,
+      "published_at": "2026-12-27T01:32:36+00:00",
+      "tldr": "",
+      "heat": 0.1331
+    },
+    {
+      "id": "rss-d11e6881",
       "title": "Teatro: virtual actor framework for Rust, from a cloud cluster to a microcontroller",
       "url": "https://users.rust-lang.org/t/teatro-virtual-actor-framework-for-rust-from-a-cloud-cluster-to-a-microcontroller/144750",
       "domain": "users.rust-lang.org",
-      "score": 59.09,
+      "score": 48.13,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 32.26,
+      "age_hours": 39.36,
       "published_at": "2026-12-25T16:57:57+00:00",
       "tldr": "",
-      "heat": 0.0698
+      "heat": 0.052
     },
     {
       "id": "hn-51053371",
       "title": "Show HN: Omega – High Performance Proof-Checked Systems Language",
       "url": "https://www.youtube.com/watch?v=gxDSO-GolFw",
       "domain": "youtube.com",
-      "score": 15.38,
+      "score": 12.22,
       "hn_points": 2,
       "tldr": "",
       "source": "hn",
-      "age_hours": 28.97,
+      "age_hours": 36.07,
       "published_at": "2026-12-25T20:15:08+00:00",
-      "heat": 0.0182
+      "heat": 0.0132
     }
   ]
 }
