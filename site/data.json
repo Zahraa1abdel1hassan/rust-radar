@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:54:32.297943+00:00",
+  "generated_at": "2026-12-27T20:25:30.278550+00:00",
   "niche": "Rust",
   "stories": [
     {
@@ -7,91 +7,104 @@
       "title": "Ask HN: What is with the whole stop reading code posts?",
       "url": "https://news.ycombinator.com/item?id=51063238",
       "domain": "news.ycombinator.com",
-      "score": 991.09,
-      "hn_points": 326,
+      "score": 1027.08,
+      "hn_points": 339,
       "tldr": "",
       "source": "hn",
-      "age_hours": 23.2,
+      "age_hours": 27.72,
       "published_at": "2026-12-26T16:42:17+00:00",
       "heat": 1.0
     },
     {
-      "id": "rss-70f132a5",
+      "id": "rss-784f4325",
+      "title": "VulkanTerm. The MetalTerm clone but for Wayland",
+      "url": "https://users.rust-lang.org/t/vulkanterm-the-metalterm-clone-but-for-wayland/144781",
+      "domain": "users.rust-lang.org",
+      "score": 147.27,
+      "hn_points": null,
+      "source": "rss",
+      "age_hours": 0.64,
+      "published_at": "2026-12-27T19:47:18+00:00",
+      "tldr": "",
+      "heat": 0.1434
+    },
+    {
+      "id": "rss-a459e312",
       "title": "A small Rust tool for checking Instagram follower exports locally",
       "url": "https://users.rust-lang.org/t/a-small-rust-tool-for-checking-instagram-follower-exports-locally/144780",
       "domain": "users.rust-lang.org",
-      "score": 143.9,
+      "score": 126.31,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 1.44,
+      "age_hours": 5.95,
       "published_at": "2026-12-27T14:28:15+00:00",
       "tldr": "",
-      "heat": 0.1452
+      "heat": 0.123
     },
     {
-      "id": "rss-8f21cbc4",
+      "id": "rss-69ab92af",
       "title": "GekkZero, a no_std positioning engine in Rust -- looking for help measuring IMU processing cost",
       "url": "https://users.rust-lang.org/t/gekkzero-a-no-std-positioning-engine-in-rust-looking-for-help-measuring-imu-processing-cost/144776",
       "domain": "users.rust-lang.org",
-      "score": 125.62,
+      "score": 110.26,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 6.14,
+      "age_hours": 10.66,
       "published_at": "2026-12-27T09:45:59+00:00",
       "tldr": "",
-      "heat": 0.1267
+      "heat": 0.1074
     },
     {
-      "id": "rss-a59988fb",
+      "id": "rss-09562f5e",
       "title": "Transit: Type safe RPC",
       "url": "https://users.rust-lang.org/t/transit-type-safe-rpc/144774",
       "domain": "users.rust-lang.org",
-      "score": 99.06,
+      "score": 86.95,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 14.36,
+      "age_hours": 18.88,
       "published_at": "2026-12-27T01:32:36+00:00",
       "tldr": "",
-      "heat": 0.1
+      "heat": 0.0847
     },
     {
       "id": "hn-51074572",
       "title": "Show HN: Verified SectorLISP",
       "url": "https://github.com/jcguu95/verified-sectorlisp/tree/b0a7eecff171b2368b586fe325a1a31e3eef7221",
       "domain": "github.com",
-      "score": 53.67,
+      "score": 42.72,
       "hn_points": 2,
       "tldr": "",
       "source": "hn",
-      "age_hours": 0.83,
+      "age_hours": 5.34,
       "published_at": "2026-12-27T15:04:52+00:00",
-      "heat": 0.0542
+      "heat": 0.0416
     },
     {
-      "id": "rss-b7cbe677",
+      "id": "rss-be03e717",
       "title": "Teatro: virtual actor framework for Rust, from a cloud cluster to a microcontroller",
       "url": "https://users.rust-lang.org/t/teatro-virtual-actor-framework-for-rust-from-a-cloud-cluster-to-a-microcontroller/144750",
       "domain": "users.rust-lang.org",
-      "score": 38.66,
+      "score": 33.94,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 46.94,
+      "age_hours": 51.46,
       "published_at": "2026-12-25T16:57:57+00:00",
       "tldr": "",
-      "heat": 0.039
+      "heat": 0.033
     },
     {
       "id": "hn-51053371",
       "title": "Show HN: Omega – High Performance Proof-Checked Systems Language",
       "url": "https://www.youtube.com/watch?v=gxDSO-GolFw",
       "domain": "youtube.com",
-      "score": 10.02,
+      "score": 9.09,
       "hn_points": 2,
       "tldr": "",
       "source": "hn",
-      "age_hours": 43.66,
+      "age_hours": 48.17,
       "published_at": "2026-12-25T20:15:08+00:00",
-      "heat": 0.0101
+      "heat": 0.0089
     }
   ]
 }
