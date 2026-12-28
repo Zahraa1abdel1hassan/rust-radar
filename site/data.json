@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:25:30.278550+00:00",
+  "generated_at": "2026-12-28T00:40:04.379616+00:00",
   "niche": "Rust",
   "stories": [
     {
@@ -7,104 +7,104 @@
       "title": "Ask HN: What is with the whole stop reading code posts?",
       "url": "https://news.ycombinator.com/item?id=51063238",
       "domain": "news.ycombinator.com",
-      "score": 1027.08,
-      "hn_points": 339,
+      "score": 1048.89,
+      "hn_points": 347,
       "tldr": "",
       "source": "hn",
-      "age_hours": 27.72,
+      "age_hours": 31.96,
       "published_at": "2026-12-26T16:42:17+00:00",
       "heat": 1.0
     },
     {
-      "id": "rss-784f4325",
+      "id": "rss-355d6faa",
       "title": "VulkanTerm. The MetalTerm clone but for Wayland",
       "url": "https://users.rust-lang.org/t/vulkanterm-the-metalterm-clone-but-for-wayland/144781",
       "domain": "users.rust-lang.org",
-      "score": 147.27,
+      "score": 130.29,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 0.64,
+      "age_hours": 4.88,
       "published_at": "2026-12-27T19:47:18+00:00",
       "tldr": "",
-      "heat": 0.1434
+      "heat": 0.1242
     },
     {
-      "id": "rss-a459e312",
+      "id": "rss-8f408e64",
       "title": "A small Rust tool for checking Instagram follower exports locally",
       "url": "https://users.rust-lang.org/t/a-small-rust-tool-for-checking-instagram-follower-exports-locally/144780",
       "domain": "users.rust-lang.org",
-      "score": 126.31,
+      "score": 111.74,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 5.95,
+      "age_hours": 10.2,
       "published_at": "2026-12-27T14:28:15+00:00",
       "tldr": "",
-      "heat": 0.123
+      "heat": 0.1065
     },
     {
-      "id": "rss-69ab92af",
+      "id": "rss-507d4974",
       "title": "GekkZero, a no_std positioning engine in Rust -- looking for help measuring IMU processing cost",
       "url": "https://users.rust-lang.org/t/gekkzero-a-no-std-positioning-engine-in-rust-looking-for-help-measuring-imu-processing-cost/144776",
       "domain": "users.rust-lang.org",
-      "score": 110.26,
+      "score": 97.54,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 10.66,
+      "age_hours": 14.9,
       "published_at": "2026-12-27T09:45:59+00:00",
       "tldr": "",
-      "heat": 0.1074
+      "heat": 0.093
     },
     {
-      "id": "rss-09562f5e",
+      "id": "rss-cb4fd7fc",
       "title": "Transit: Type safe RPC",
       "url": "https://users.rust-lang.org/t/transit-type-safe-rpc/144774",
       "domain": "users.rust-lang.org",
-      "score": 86.95,
+      "score": 76.92,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 18.88,
+      "age_hours": 23.12,
       "published_at": "2026-12-27T01:32:36+00:00",
       "tldr": "",
-      "heat": 0.0847
+      "heat": 0.0733
     },
     {
       "id": "hn-51074572",
       "title": "Show HN: Verified SectorLISP",
       "url": "https://github.com/jcguu95/verified-sectorlisp/tree/b0a7eecff171b2368b586fe325a1a31e3eef7221",
       "domain": "github.com",
-      "score": 42.72,
+      "score": 34.74,
       "hn_points": 2,
       "tldr": "",
       "source": "hn",
-      "age_hours": 5.34,
+      "age_hours": 9.59,
       "published_at": "2026-12-27T15:04:52+00:00",
-      "heat": 0.0416
+      "heat": 0.0331
     },
     {
-      "id": "rss-be03e717",
+      "id": "rss-e51f329a",
       "title": "Teatro: virtual actor framework for Rust, from a cloud cluster to a microcontroller",
       "url": "https://users.rust-lang.org/t/teatro-virtual-actor-framework-for-rust-from-a-cloud-cluster-to-a-microcontroller/144750",
       "domain": "users.rust-lang.org",
-      "score": 33.94,
+      "score": 30.02,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 51.46,
+      "age_hours": 55.7,
       "published_at": "2026-12-25T16:57:57+00:00",
       "tldr": "",
-      "heat": 0.033
+      "heat": 0.0286
     },
     {
       "id": "hn-51053371",
       "title": "Show HN: Omega – High Performance Proof-Checked Systems Language",
       "url": "https://www.youtube.com/watch?v=gxDSO-GolFw",
       "domain": "youtube.com",
-      "score": 9.09,
+      "score": 8.42,
       "hn_points": 2,
       "tldr": "",
       "source": "hn",
-      "age_hours": 48.17,
+      "age_hours": 52.42,
       "published_at": "2026-12-25T20:15:08+00:00",
-      "heat": 0.0089
+      "heat": 0.008
     }
   ]
 }
