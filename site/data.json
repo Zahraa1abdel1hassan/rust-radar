@@ -1,110 +1,110 @@
 {
-  "generated_at": "2026-12-29T10:30:29.303130+00:00",
+  "generated_at": "2026-12-29T18:33:36.207219+00:00",
   "niche": "Rust",
   "stories": [
     {
-      "id": "hn-51063238",
-      "title": "Ask HN: What is with the whole stop reading code posts?",
-      "url": "https://news.ycombinator.com/item?id=51063238",
-      "domain": "news.ycombinator.com",
-      "score": 1078.12,
-      "hn_points": 359,
-      "tldr": "",
-      "source": "hn",
-      "age_hours": 65.8,
-      "published_at": "2026-12-26T16:42:17+00:00",
-      "heat": 1.0
-    },
-    {
-      "id": "rss-923e049c",
+      "id": "rss-1b5c6988",
       "title": "Ream: a <2 MiB single-binary DOCX to PDF converter in pure Rust",
       "url": "https://users.rust-lang.org/t/ream-a-2-mib-single-binary-docx-to-pdf-converter-in-pure-rust/144785",
       "domain": "users.rust-lang.org",
-      "score": 70.07,
+      "score": 55.53,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 26.35,
+      "age_hours": 34.41,
       "published_at": "2026-12-28T08:09:13+00:00",
       "tldr": "",
-      "heat": 0.065
+      "heat": 1.0
     },
     {
-      "id": "rss-76ea533e",
+      "id": "rss-6d13ed78",
       "title": "GekkZero – A no_std, zero-allocation positioning engine for GNSS integrity and inertial navigation",
       "url": "https://users.rust-lang.org/t/gekkzero-a-no-std-zero-allocation-positioning-engine-for-gnss-integrity-and-inertial-navigation/144784",
       "domain": "users.rust-lang.org",
-      "score": 66.57,
+      "score": 52.76,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 28.13,
+      "age_hours": 36.18,
       "published_at": "2026-12-28T06:22:42+00:00",
       "tldr": "",
-      "heat": 0.0617
+      "heat": 0.9501
     },
     {
-      "id": "rss-d103d967",
+      "id": "rss-ab662769",
       "title": "VulkanTerm. The MetalTerm clone but for Wayland",
       "url": "https://users.rust-lang.org/t/vulkanterm-the-metalterm-clone-but-for-wayland/144781",
       "domain": "users.rust-lang.org",
-      "score": 49.03,
+      "score": 38.86,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 38.72,
+      "age_hours": 46.77,
       "published_at": "2026-12-27T19:47:18+00:00",
       "tldr": "",
-      "heat": 0.0455
+      "heat": 0.6998
     },
     {
-      "id": "rss-fb4338a6",
+      "id": "rss-8f8377b3",
       "title": "A small Rust tool for checking Instagram follower exports locally",
       "url": "https://users.rust-lang.org/t/a-small-rust-tool-for-checking-instagram-follower-exports-locally/144780",
       "domain": "users.rust-lang.org",
-      "score": 42.05,
+      "score": 33.32,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 44.04,
+      "age_hours": 52.09,
       "published_at": "2026-12-27T14:28:15+00:00",
       "tldr": "",
-      "heat": 0.039
+      "heat": 0.6
     },
     {
-      "id": "rss-1fe5a54e",
+      "id": "rss-6bd70b49",
       "title": "GekkZero, a no_std positioning engine in Rust -- looking for help measuring IMU processing cost",
       "url": "https://users.rust-lang.org/t/gekkzero-a-no-std-positioning-engine-in-rust-looking-for-help-measuring-imu-processing-cost/144776",
       "domain": "users.rust-lang.org",
-      "score": 36.71,
+      "score": 29.09,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 48.74,
+      "age_hours": 56.79,
       "published_at": "2026-12-27T09:45:59+00:00",
       "tldr": "",
-      "heat": 0.0341
+      "heat": 0.5239
     },
     {
-      "id": "rss-9ba03e68",
+      "id": "hn-51096438",
+      "title": "Ask HN: How to Stop Neuralese",
+      "url": "https://news.ycombinator.com/item?id=51096438",
+      "domain": "news.ycombinator.com",
+      "score": 28.78,
+      "hn_points": 4,
+      "tldr": "",
+      "source": "hn",
+      "age_hours": 18.9,
+      "published_at": "2026-12-28T23:39:42+00:00",
+      "heat": 0.5183
+    },
+    {
+      "id": "rss-9ae022d4",
       "title": "Transit: Type safe RPC",
       "url": "https://users.rust-lang.org/t/transit-type-safe-rpc/144774",
       "domain": "users.rust-lang.org",
-      "score": 28.95,
+      "score": 22.94,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 56.96,
+      "age_hours": 65.02,
       "published_at": "2026-12-27T01:32:36+00:00",
       "tldr": "",
-      "heat": 0.0269
+      "heat": 0.4131
     },
     {
       "id": "hn-51093337",
       "title": "Show HN: Hen – Modern, Safe, System Programming Language",
       "url": "https://henlang.github.io/Manual/",
       "domain": "henlang.github.io",
-      "score": 24.75,
+      "score": 16.66,
       "hn_points": 1,
       "tldr": "",
       "source": "hn",
-      "age_hours": 14.41,
+      "age_hours": 22.47,
       "published_at": "2026-12-28T20:05:37+00:00",
-      "heat": 0.023
+      "heat": 0.3
     }
   ]
 }
