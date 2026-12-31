@@ -1,97 +1,71 @@
 {
-  "generated_at": "2026-12-31T02:13:16.453529+00:00",
+  "generated_at": "2026-12-31T10:17:16.933051+00:00",
   "niche": "Rust",
   "stories": [
     {
-      "id": "rss-cdeaa3ce",
+      "id": "rss-aaaba350",
       "title": "This Week in Rust 684",
       "url": "https://this-week-in-rust.org/blog/2026/12/30/this-week-in-rust-684/",
       "domain": "this-week-in-rust.org",
-      "score": 108.36,
+      "score": 85.84,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 21.22,
+      "age_hours": 29.29,
       "published_at": "2026-12-30T05:00:00+00:00",
       "tldr": "",
       "heat": 1.0
     },
     {
-      "id": "rss-d3040702",
+      "id": "rss-c0142399",
       "title": "Runx v0.7.3 — A Rust CLI for portable project runtimes (contributors welcome)",
       "url": "https://users.rust-lang.org/t/runx-v0-7-3-a-rust-cli-for-portable-project-runtimes-contributors-welcome/144844",
       "domain": "users.rust-lang.org",
-      "score": 88.83,
+      "score": 70.37,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 18.14,
+      "age_hours": 26.21,
       "published_at": "2026-12-30T08:04:42+00:00",
       "tldr": "",
       "heat": 0.8198
-    },
-    {
-      "id": "rss-5a191216",
-      "title": "Trame 2.1, faster Rust testing, coverage-based test selection, Cargo workspaces",
-      "url": "https://users.rust-lang.org/t/trame-2-1-faster-rust-testing-coverage-based-test-selection-cargo-workspaces/144838",
-      "domain": "users.rust-lang.org",
-      "score": 71.87,
-      "hn_points": null,
-      "source": "rss",
-      "age_hours": 25.48,
-      "published_at": "2026-12-30T00:44:39+00:00",
-      "tldr": "",
-      "heat": 0.6633
     },
     {
       "id": "hn-51113247",
       "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
       "url": "https://github.com/Kaiyao-Ge/vg-api",
       "domain": "github.com",
-      "score": 66.34,
+      "score": 61.75,
       "hn_points": 18,
       "tldr": "",
       "source": "hn",
-      "age_hours": 24.22,
+      "age_hours": 32.29,
       "published_at": "2026-12-30T02:00:08+00:00",
-      "heat": 0.6122
+      "heat": 0.7194
+    },
+    {
+      "id": "rss-a639d05f",
+      "title": "Trame 2.1, faster Rust testing, coverage-based test selection, Cargo workspaces",
+      "url": "https://users.rust-lang.org/t/trame-2-1-faster-rust-testing-coverage-based-test-selection-cargo-workspaces/144838",
+      "domain": "users.rust-lang.org",
+      "score": 56.93,
+      "hn_points": null,
+      "source": "rss",
+      "age_hours": 33.54,
+      "published_at": "2026-12-30T00:44:39+00:00",
+      "tldr": "",
+      "heat": 0.6632
     },
     {
       "id": "hn-51119518",
       "title": "Ask HN: Programming languages and projects that alter your mental state",
       "url": "https://news.ycombinator.com/item?id=51119518",
       "domain": "news.ycombinator.com",
-      "score": 40.97,
+      "score": 31.3,
       "hn_points": 5,
       "tldr": "",
       "source": "hn",
-      "age_hours": 11.34,
+      "age_hours": 19.4,
       "published_at": "2026-12-30T14:52:59+00:00",
-      "heat": 0.3781
-    },
-    {
-      "id": "rss-4c628277",
-      "title": "Ream: a <2 MiB single-binary DOCX to PDF converter in pure Rust",
-      "url": "https://users.rust-lang.org/t/ream-a-2-mib-single-binary-docx-to-pdf-converter-in-pure-rust/144785",
-      "domain": "users.rust-lang.org",
-      "score": 22.25,
-      "hn_points": null,
-      "source": "rss",
-      "age_hours": 66.07,
-      "published_at": "2026-12-28T08:09:13+00:00",
-      "tldr": "",
-      "heat": 0.2053
-    },
-    {
-      "id": "rss-7fac42a8",
-      "title": "GekkZero – A no_std, zero-allocation positioning engine for GNSS integrity and inertial navigation",
-      "url": "https://users.rust-lang.org/t/gekkzero-a-no-std-zero-allocation-positioning-engine-for-gnss-integrity-and-inertial-navigation/144784",
-      "domain": "users.rust-lang.org",
-      "score": 21.14,
-      "hn_points": null,
-      "source": "rss",
-      "age_hours": 67.84,
-      "published_at": "2026-12-28T06:22:42+00:00",
-      "tldr": "",
-      "heat": 0.1951
+      "heat": 0.3646
     }
   ]
 }
