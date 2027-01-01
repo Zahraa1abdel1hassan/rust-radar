@@ -1,71 +1,110 @@
 {
-  "generated_at": "2027-01-01T00:01:46.480708+00:00",
+  "generated_at": "2027-01-01T07:54:04.831711+00:00",
   "niche": "Rust",
   "stories": [
     {
-      "id": "rss-4cd77c99",
-      "title": "MacroMag OS Linux - In Rust",
-      "url": "https://users.rust-lang.org/t/macromag-os-linux-in-rust/144897",
+      "id": "rss-376d3c33",
+      "title": "Quartile 0.6.0 – A data science programming language with a compiler written in Rust",
+      "url": "https://users.rust-lang.org/t/quartile-0-6-0-a-data-science-programming-language-with-a-compiler-written-in-rust/144907",
       "domain": "users.rust-lang.org",
-      "score": 140.42,
+      "score": 141.98,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 2.29,
-      "published_at": "2026-12-31T21:44:17+00:00",
+      "age_hours": 1.9,
+      "published_at": "2027-01-01T05:59:52+00:00",
       "tldr": "",
       "heat": 1.0
     },
     {
-      "id": "rss-8772c07c",
+      "id": "rss-a5cfafb2",
+      "title": "MacroMag OS Linux - In Rust",
+      "url": "https://users.rust-lang.org/t/macromag-os-linux-in-rust/144897",
+      "domain": "users.rust-lang.org",
+      "score": 111.85,
+      "hn_points": null,
+      "source": "rss",
+      "age_hours": 10.16,
+      "published_at": "2026-12-31T21:44:17+00:00",
+      "tldr": "",
+      "heat": 0.7878
+    },
+    {
+      "id": "rss-47947610",
       "title": "Introducing kawim: Behavioral Contract Diffing for Binary Libraries",
       "url": "https://users.rust-lang.org/t/introducing-kawim-behavioral-contract-diffing-for-binary-libraries/144881",
       "domain": "users.rust-lang.org",
-      "score": 101.22,
+      "score": 80.63,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 13.62,
+      "age_hours": 21.49,
       "published_at": "2026-12-31T10:24:21+00:00",
       "tldr": "",
-      "heat": 0.7208
+      "heat": 0.5679
     },
     {
-      "id": "rss-ffb44b83",
+      "id": "hn-51113247",
+      "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+      "url": "https://github.com/Kaiyao-Ge/vg-api",
+      "domain": "github.com",
+      "score": 56.22,
+      "hn_points": 18,
+      "tldr": "",
+      "source": "hn",
+      "age_hours": 53.9,
+      "published_at": "2026-12-30T02:00:08+00:00",
+      "heat": 0.396
+    },
+    {
+      "id": "rss-ae3700d3",
       "title": "This Week in Rust 684",
       "url": "https://this-week-in-rust.org/blog/2026/12/30/this-week-in-rust-684/",
       "domain": "this-week-in-rust.org",
-      "score": 57.73,
+      "score": 45.98,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 43.02,
+      "age_hours": 50.9,
       "published_at": "2026-12-30T05:00:00+00:00",
       "tldr": "",
-      "heat": 0.4111
+      "heat": 0.3238
     },
     {
-      "id": "rss-3f9e90d2",
+      "id": "rss-1ad066e5",
       "title": "Runx v0.7.3 — A Rust CLI for portable project runtimes (contributors welcome)",
       "url": "https://users.rust-lang.org/t/runx-v0-7-3-a-rust-cli-for-portable-project-runtimes-contributors-welcome/144844",
       "domain": "users.rust-lang.org",
-      "score": 47.32,
+      "score": 37.69,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 39.95,
+      "age_hours": 47.82,
       "published_at": "2026-12-30T08:04:42+00:00",
       "tldr": "",
-      "heat": 0.337
+      "heat": 0.2655
     },
     {
-      "id": "rss-afd059c8",
+      "id": "rss-a3add319",
       "title": "Trame 2.1, faster Rust testing, coverage-based test selection, Cargo workspaces",
       "url": "https://users.rust-lang.org/t/trame-2-1-faster-rust-testing-coverage-based-test-selection-cargo-workspaces/144838",
       "domain": "users.rust-lang.org",
-      "score": 38.29,
+      "score": 30.5,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 47.28,
+      "age_hours": 55.16,
       "published_at": "2026-12-30T00:44:39+00:00",
       "tldr": "",
-      "heat": 0.2727
+      "heat": 0.2148
+    },
+    {
+      "id": "hn-51119518",
+      "title": "Ask HN: Programming languages and projects that alter your mental state",
+      "url": "https://news.ycombinator.com/item?id=51119518",
+      "domain": "news.ycombinator.com",
+      "score": 22.68,
+      "hn_points": 6,
+      "tldr": "",
+      "source": "hn",
+      "age_hours": 41.02,
+      "published_at": "2026-12-30T14:52:59+00:00",
+      "heat": 0.1597
     }
   ]
 }
