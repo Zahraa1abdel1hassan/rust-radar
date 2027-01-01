@@ -1,110 +1,110 @@
 {
-  "generated_at": "2027-01-01T07:54:04.831711+00:00",
+  "generated_at": "2027-01-01T16:25:09.298550+00:00",
   "niche": "Rust",
   "stories": [
     {
-      "id": "rss-376d3c33",
-      "title": "Quartile 0.6.0 – A data science programming language with a compiler written in Rust",
-      "url": "https://users.rust-lang.org/t/quartile-0-6-0-a-data-science-programming-language-with-a-compiler-written-in-rust/144907",
+      "id": "rss-1d1504a5",
+      "title": "[ANN] VathiDB 0.9 preview: an encrypted, tamper-evident embedded database",
+      "url": "https://users.rust-lang.org/t/ann-vathidb-0-9-preview-an-encrypted-tamper-evident-embedded-database/144916",
       "domain": "users.rust-lang.org",
-      "score": 141.98,
+      "score": 123.49,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 1.9,
-      "published_at": "2027-01-01T05:59:52+00:00",
+      "age_hours": 6.73,
+      "published_at": "2027-01-01T09:41:09+00:00",
       "tldr": "",
       "heat": 1.0
     },
     {
-      "id": "rss-a5cfafb2",
+      "id": "rss-4f40879d",
+      "title": "Quartile 0.6.0 – A data science programming language with a compiler written in Rust",
+      "url": "https://users.rust-lang.org/t/quartile-0-6-0-a-data-science-programming-language-with-a-compiler-written-in-rust/144907",
+      "domain": "users.rust-lang.org",
+      "score": 111.02,
+      "hn_points": null,
+      "source": "rss",
+      "age_hours": 10.42,
+      "published_at": "2027-01-01T05:59:52+00:00",
+      "tldr": "",
+      "heat": 0.899
+    },
+    {
+      "id": "rss-2c6a1c3a",
       "title": "MacroMag OS Linux - In Rust",
       "url": "https://users.rust-lang.org/t/macromag-os-linux-in-rust/144897",
       "domain": "users.rust-lang.org",
-      "score": 111.85,
+      "score": 87.46,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 10.16,
+      "age_hours": 18.68,
       "published_at": "2026-12-31T21:44:17+00:00",
       "tldr": "",
-      "heat": 0.7878
+      "heat": 0.7082
     },
     {
-      "id": "rss-47947610",
+      "id": "rss-8985aff0",
       "title": "Introducing kawim: Behavioral Contract Diffing for Binary Libraries",
       "url": "https://users.rust-lang.org/t/introducing-kawim-behavioral-contract-diffing-for-binary-libraries/144881",
       "domain": "users.rust-lang.org",
-      "score": 80.63,
+      "score": 63.04,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 21.49,
+      "age_hours": 30.01,
       "published_at": "2026-12-31T10:24:21+00:00",
       "tldr": "",
-      "heat": 0.5679
+      "heat": 0.5105
     },
     {
-      "id": "hn-51113247",
-      "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
-      "url": "https://github.com/Kaiyao-Ge/vg-api",
-      "domain": "github.com",
-      "score": 56.22,
-      "hn_points": 18,
-      "tldr": "",
-      "source": "hn",
-      "age_hours": 53.9,
-      "published_at": "2026-12-30T02:00:08+00:00",
-      "heat": 0.396
-    },
-    {
-      "id": "rss-ae3700d3",
+      "id": "rss-b1b34e50",
       "title": "This Week in Rust 684",
       "url": "https://this-week-in-rust.org/blog/2026/12/30/this-week-in-rust-684/",
       "domain": "this-week-in-rust.org",
-      "score": 45.98,
+      "score": 35.95,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 50.9,
+      "age_hours": 59.42,
       "published_at": "2026-12-30T05:00:00+00:00",
       "tldr": "",
-      "heat": 0.3238
+      "heat": 0.2911
     },
     {
-      "id": "rss-1ad066e5",
+      "id": "rss-40f5bcca",
       "title": "Runx v0.7.3 — A Rust CLI for portable project runtimes (contributors welcome)",
       "url": "https://users.rust-lang.org/t/runx-v0-7-3-a-rust-cli-for-portable-project-runtimes-contributors-welcome/144844",
       "domain": "users.rust-lang.org",
-      "score": 37.69,
+      "score": 29.47,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 47.82,
+      "age_hours": 56.34,
       "published_at": "2026-12-30T08:04:42+00:00",
       "tldr": "",
-      "heat": 0.2655
+      "heat": 0.2386
     },
     {
-      "id": "rss-a3add319",
+      "id": "rss-7af0d0e9",
       "title": "Trame 2.1, faster Rust testing, coverage-based test selection, Cargo workspaces",
       "url": "https://users.rust-lang.org/t/trame-2-1-faster-rust-testing-coverage-based-test-selection-cargo-workspaces/144838",
       "domain": "users.rust-lang.org",
-      "score": 30.5,
+      "score": 23.85,
       "hn_points": null,
       "source": "rss",
-      "age_hours": 55.16,
+      "age_hours": 63.67,
       "published_at": "2026-12-30T00:44:39+00:00",
       "tldr": "",
-      "heat": 0.2148
+      "heat": 0.1931
     },
     {
       "id": "hn-51119518",
       "title": "Ask HN: Programming languages and projects that alter your mental state",
       "url": "https://news.ycombinator.com/item?id=51119518",
       "domain": "news.ycombinator.com",
-      "score": 22.68,
+      "score": 20.86,
       "hn_points": 6,
       "tldr": "",
       "source": "hn",
-      "age_hours": 41.02,
+      "age_hours": 49.54,
       "published_at": "2026-12-30T14:52:59+00:00",
-      "heat": 0.1597
+      "heat": 0.1689
     }
   ]
 }
